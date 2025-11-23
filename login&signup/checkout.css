@@ -1,0 +1,312 @@
+/* Custom properties for colors (based on your services.css) */
+:root {
+    --main-color-dark: #1c1c3c; /* Dark Blue/Navy */
+    --text-color-primary: #a06c6a; /* Rose/Accent Color */
+    --accent-color: #a06c6a; 
+    --light-bg: #f7f7f7;
+    --border-color: rgba(160, 108, 106, 0.2); 
+}
+
+/* 🟢 FIX 1: Body/Main Overrides for White Background and Layout 🟢 */
+/* Kailangan ito para mag-stack nang tama ang Header, Main, at Footer */
+.checkout-body {
+    background-color: #ffffff; /* 👈 Set background to WHITE */
+    display: flex;
+    flex-direction: column; 
+    min-height: 100vh; 
+    margin: 0; 
+    font-family: 'Poppins', sans-serif;
+    padding: 0; /* Ensures no padding on the body */
+}
+
+/* 🟢 FIX 2: Remove extra space in Main container 🟢 */
+.checkout-main {
+    flex: 1; 
+    width: 100%;
+    /* I-remove ang default large padding */
+    padding: 40px 0; /* Add top/bottom padding lang, no side padding */
+    display: flex; 
+    justify-content: center; /* Center the profile card horizontally */
+    align-items: flex-start; /* Start content from the top */
+    box-sizing: border-box;
+    /* Para hindi lumaki ang main content at ma-alis ang extra space sa gilid */
+    max-width: 100%;
+}
+
+/* I-check ang header/footer sa services.css kung meron silang fixed width na nagko-cause ng space */
+/* Kung meron, kailangan i-update ang services.css, pero for now, focus tayo sa checkout.css */
+
+
+/* --- PROFILE INFORMATION BOX STYLES (Based on Image) --- */
+
+.checkout-container {
+    width: 100%;
+    max-width: 380px; 
+    background: white;
+    border-radius: 40px; 
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    padding: 20px 25px;
+    box-sizing: border-box;
+}
+
+/* Header Section (Back Arrow and Title) */
+.checkout-header {
+    display: flex;
+    align-items: center;
+    padding: 10px 0 20px 0;
+    margin-bottom: 10px;
+}
+
+.back-arrow {
+   color: var(--text-color-primary);
+    margin-right: 15px;
+    padding: 5px;
+    display: flex;
+    text-decoration: none;
+}
+
+.checkout-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-color-primary);
+    letter-spacing: 1px;
+    margin: 0;
+    flex-grow: 1;
+    text-align: center;
+    transform: translateX(-15px); 
+}
+
+/* Information Cards (Full Name, Contact Number) */
+.info-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border-color);
+}
+
+.icon-section {
+    color: var(--text-color-primary); 
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.input-section {
+    flex-grow: 1;
+}
+
+.input-section label {
+    display: block;
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 2px;
+}
+
+.profile-input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 2px 0;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    background: transparent;
+}
+
+.profile-input:focus {
+    border-bottom-color: var(--accent-color);
+}
+
+
+/* Address Card Specific Styles */
+.address-card {
+    align-items: flex-start; 
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.address-card .icon-section {
+    margin-top: 5px;
+}
+
+.address-inputs label {
+    font-weight: 800;
+    color: var(--text-color-primary);
+    font-size: 14px;
+    margin-bottom: 10px;
+    letter-spacing:1px;
+}
+
+.profile-input-small {
+   font-size: 10px;
+    letter-spacing:1px;
+    border-bottom-color: #e0e0e0; 
+  padding-top: 10px;
+    padding-bottom: 10px;
+     font-family: 'Poppins', sans-serif;
+}
+
+
+/* Footer Section (Total Payment and Button) */
+.checkout-footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    margin-bottom: 10px;
+}
+
+.total-display {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 25px;
+margin-top: 25px;
+
+}
+
+.total-label {
+    display: block;
+    font-size: 15px;
+    font-weight: 800;
+   letter-spacing:1px;
+    color: var(--text-color-primary);
+    
+}
+
+.total-amount {
+    letter-spacing:2px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-color-primary);
+}
+
+.place-order-btn {
+   
+     padding: 8px 15px;
+    background-color: var(--accent-color); /* Primary color */
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing:1px;
+}
+
+.place-order-btn:hover {
+    background-color: var(--text-color-primary);
+    background-color: darkred; 
+}
+
+/* --- PROFILE DROPDOWN (FINAL EMJOI VERSION) --- */
+.profile-dropdown-container {
+    position: relative;
+    display: inline-block;
+}
+
+/* 1. Profile Icon (BUTTON) - Gi-flex aron ma-linya ang emoji ug ang arrow */
+.profile-icon {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    outline: none; 
+    display: flex; /* Aron maglinya ang emoji ug ang arrow */
+    align-items: center; 
+   
+}
+
+/* 2. Emoji Icon */
+.emoji-icon {
+    font-size: 30px; 
+    line-height: 1; 
+    display: block;
+}
+
+/* 3. Indicator Arrow */
+.dropdown-indicator {
+    font-size: 25px; 
+    color: #555; 
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+/* 4. I-rotate ang arrow kung aktibo ang menu */
+.profile-dropdown-container.active .dropdown-indicator {
+    transform: rotate(180deg);
+}
+
+
+/* 5. Styling sa Dropdown Menu */
+.dropdown-menu {
+    position: absolute;
+    top: 100%; 
+    right: 0; 
+    
+    background-color: white;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); 
+    z-index: 10; 
+    min-width: 250px; 
+    border-radius: 4px;
+    padding: 5px 0;
+    
+    /* ITAGO ANG MENU SA SINUGDANAN */
+    display: none; 
+}
+
+/* 6. IPAKITA ANG MENU */
+.profile-dropdown-container.active .dropdown-menu {
+    display: block;
+}
+
+/* 7. Dropdown Items */
+.dropdown-item {
+    color: #555; 
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+     border-radius: 10px;
+}
+
+.dropdown-item:hover {
+    background-color: #f1f1f1;
+}
+.settings-btn {
+     color: #555; 
+    font-weight: 500;
+     letter-spacing: 1px;
+    font-weight: bold;
+    padding-top: 10px; 
+    padding-bottom: 10px; 
+    font-size:13px;
+    /* Gipa-ibabaw gamay sa logout button */
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 5px;
+}
+
+/* Siguraduha nga lahi gihapon ang hover effect */
+.settings-btn:hover {
+     background-color: #f1f1f1;
+}
+
+/* 8. Logout Button */
+.logout-btn {
+    color: #555; 
+    font-weight: bold;
+    border-top: 1px solid #eee;
+    margin-top: 5px;
+    padding-top: 10px;
+     font-size:12px;
+    letter-spacing: 1px;
+}
+.logout-btn:hover {
+    background-color: #f1f1f1;
+}

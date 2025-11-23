@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLS Boarding House</title>
+  <link rel="stylesheet" href="user.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="picture/logo.png" alt="SOLS Logo">
+    </div>
+
+    <nav class="navbar">
+      <a href="user.html" id="nav-home">HOME</a>
+      <a href="services.html" id="nav-services">SERVICES</a>
+      <a href="#">ABOUT US</a>
+      <a href="#">CONTACT US</a>
+    </nav>
+
+<div class="profile-dropdown-container">
+    <button class="profile-icon" id="profileIconToggle">
+        <span class="emoji-icon">👤</span> 
+        <span class="dropdown-indicator">▾</span>
+    </button>
+
+    <div class="dropdown-menu" id="logoutDropdown">
+       <a href="profile.html" class="dropdown-item settings-btn">PROFILE INFORMATION</a>
+         <a href="index.html" class="dropdown-item logout-btn">LOGOUT</a>
+    </div>
+</div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <div class="home-container">
+      <div class="text-section">
+        <h1>WELCOME TO <span>SOLS</span> BOARDING HOUSE</h1>
+        <p>THIS ONLINE BOOKING SYSTEM REMOVES THE NEED FOR MANUAL RESERVATIONS</p>
+        <button class="reserve-btn" onclick="window.location.href='services.html'">BOOK A RESERVATION NOW →</button>
+      </div>
+
+      <div class="illustration">
+        <img src="picture/building.png" alt="Building Illustration">
+      </div>
+    </div>
+
+    <div class="services-topbar">
+  <button class="hamburger" aria-label="menu" onclick="window.location.href='services.html'">☰</button>
+
+  <h1 class="title"><span>SERVICES</span> <span class="muted">OFFERED</span></h1>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search">
+    <div class="cart-icon" onclick="window.location.href='services.html'" style="cursor: pointer;">🛒</div>
+  </div>
+</div>
+
+
+<div class="services-grid-detail">
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 1</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 1 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn" onclick="window.location.href='services.html'">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/download.jpeg" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 2</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 2 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn" onclick="window.location.href='services.html'">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room2.jpeg" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 3</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 3 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn" onclick="window.location.href='services.html'">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room3.png" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 4</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 4 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn" onclick="window.location.href='services.html'">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room4.jpeg" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 5</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 5 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn" onclick="window.location.href='services.html'">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room2.jpeg" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 6</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 6 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn" onclick="window.location.href='services.html'">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room3.png" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+</div>
+
+    
+  </main>
+
+ <footer class="footer">
+    <div>
+      <h3>@<span>SOLS</span> Boarding House</h3>
+     
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <p>Home</p>
+      <p>Services</p>
+      <p>About Us</p>
+      <p>Contact Us</p>
+    </div>
+
+    <div>
+      <h4>Extra Links</h4>
+      <p>Help Center</p>
+      <p>Privacy Policy</p>
+      <p>Terms & Conditions</p>
+      <p>Customer Support</p>
+    </div>
+  </footer>
+
+  <!-- Highlight active nav link based on current page -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Get current page filename
+      const currentPage = window.location.pathname.split('/').pop() || 'user.html';
+      
+      // Remove active class from all nav links
+      document.querySelectorAll('.navbar a').forEach(link => {
+        link.classList.remove('active');
+      });
+      
+      // Add active class to current page's nav link
+      if (currentPage === 'user.html' || currentPage === '') {
+        document.getElementById('nav-home')?.classList.add('active');
+      } else if (currentPage === 'services.html') {
+        document.getElementById('nav-services')?.classList.add('active');
+      }
+    });
+
+  // Kopyaha kini sa duha ka HTML files (sa ubos sa <body> o sa separate .js file)
+document.addEventListener('DOMContentLoaded', function() {
+    const profileIcon = document.getElementById('profileIconToggle');
+    const container = document.querySelector('.profile-dropdown-container');
+
+    if (profileIcon && container) {
+        // I-toggle ang 'active' class
+        profileIcon.addEventListener('click', function() {
+            container.classList.toggle('active');
+        });
+
+        // Tago-a ang menu kung mag-click sa gawas
+        document.addEventListener('click', function(event) {
+            if (!container.contains(event.target)) {
+                container.classList.remove('active');
+            }
+        });
+    }
+});
+  </script>
+
+  <script src="script.js"></script>
+  <script src="ajax.js"></script>
+  
+</body>
+</html>

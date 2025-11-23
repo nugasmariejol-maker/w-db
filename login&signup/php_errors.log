@@ -1,0 +1,2434 @@
+[04-Nov-2025 14:56:44 UTC] === New Request ===
+[04-Nov-2025 14:56:44 UTC] Method: POST
+[04-Nov-2025 14:56:44 UTC] Action: signup
+[04-Nov-2025 14:56:44 UTC] POST data: Array
+(
+    [firstname] => Marie Lou
+    [lastname] => Nugas
+    [phone] => 09703735659
+    [birthdate] => 2004-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:56:44 UTC] Processing signup request
+[04-Nov-2025 14:56:44 UTC] Validating data...
+[04-Nov-2025 14:56:44 UTC] User registration successful
+[04-Nov-2025 14:56:47 UTC] === New Request ===
+[04-Nov-2025 14:56:47 UTC] Method: POST
+[04-Nov-2025 14:56:47 UTC] Action: signup
+[04-Nov-2025 14:56:47 UTC] POST data: Array
+(
+    [firstname] => Marie Lou
+    [lastname] => Nugas
+    [phone] => 09703735659
+    [birthdate] => 2004-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:56:47 UTC] Processing signup request
+[04-Nov-2025 14:56:47 UTC] Validating data...
+[04-Nov-2025 14:56:47 UTC] Email already exists: meme@yahoo.com
+[04-Nov-2025 14:56:47 UTC] === New Request ===
+[04-Nov-2025 14:56:47 UTC] Method: POST
+[04-Nov-2025 14:56:47 UTC] Action: signup
+[04-Nov-2025 14:56:47 UTC] POST data: Array
+(
+    [firstname] => Marie Lou
+    [lastname] => Nugas
+    [phone] => 09703735659
+    [birthdate] => 2004-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:56:47 UTC] Processing signup request
+[04-Nov-2025 14:56:47 UTC] Validating data...
+[04-Nov-2025 14:56:47 UTC] Email already exists: meme@yahoo.com
+[04-Nov-2025 14:56:48 UTC] === New Request ===
+[04-Nov-2025 14:56:48 UTC] Method: POST
+[04-Nov-2025 14:56:48 UTC] Action: signup
+[04-Nov-2025 14:56:48 UTC] POST data: Array
+(
+    [firstname] => Marie Lou
+    [lastname] => Nugas
+    [phone] => 09703735659
+    [birthdate] => 2004-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:56:48 UTC] Processing signup request
+[04-Nov-2025 14:56:48 UTC] Validating data...
+[04-Nov-2025 14:56:48 UTC] Email already exists: meme@yahoo.com
+[04-Nov-2025 14:58:26 UTC] === New Request ===
+[04-Nov-2025 14:58:26 UTC] Method: POST
+[04-Nov-2025 14:58:26 UTC] Action: signup
+[04-Nov-2025 14:58:26 UTC] POST data: Array
+(
+    [firstname] => Magi
+    [lastname] => Sabul
+    [phone] => 09876734456
+    [birthdate] => 2003-05-19
+    [suffix] => 
+    [gender] => male
+    [email] => magi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:58:26 UTC] Processing signup request
+[04-Nov-2025 14:58:26 UTC] Validating data...
+[04-Nov-2025 14:58:26 UTC] User registration successful
+[04-Nov-2025 14:58:27 UTC] === New Request ===
+[04-Nov-2025 14:58:27 UTC] Method: POST
+[04-Nov-2025 14:58:27 UTC] Action: signup
+[04-Nov-2025 14:58:27 UTC] POST data: Array
+(
+    [firstname] => Magi
+    [lastname] => Sabul
+    [phone] => 09876734456
+    [birthdate] => 2003-05-19
+    [suffix] => 
+    [gender] => male
+    [email] => magi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:58:27 UTC] Processing signup request
+[04-Nov-2025 14:58:27 UTC] Validating data...
+[04-Nov-2025 14:58:27 UTC] Email already exists: magi@yahoo.com
+[04-Nov-2025 14:58:27 UTC] === New Request ===
+[04-Nov-2025 14:58:27 UTC] Method: POST
+[04-Nov-2025 14:58:27 UTC] Action: signup
+[04-Nov-2025 14:58:27 UTC] POST data: Array
+(
+    [firstname] => Magi
+    [lastname] => Sabul
+    [phone] => 09876734456
+    [birthdate] => 2003-05-19
+    [suffix] => 
+    [gender] => male
+    [email] => magi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:58:27 UTC] Processing signup request
+[04-Nov-2025 14:58:27 UTC] Validating data...
+[04-Nov-2025 14:58:27 UTC] Email already exists: magi@yahoo.com
+[04-Nov-2025 14:58:27 UTC] === New Request ===
+[04-Nov-2025 14:58:27 UTC] Method: POST
+[04-Nov-2025 14:58:27 UTC] Action: signup
+[04-Nov-2025 14:58:27 UTC] POST data: Array
+(
+    [firstname] => Magi
+    [lastname] => Sabul
+    [phone] => 09876734456
+    [birthdate] => 2003-05-19
+    [suffix] => 
+    [gender] => male
+    [email] => magi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:58:27 UTC] Processing signup request
+[04-Nov-2025 14:58:27 UTC] Validating data...
+[04-Nov-2025 14:58:27 UTC] Email already exists: magi@yahoo.com
+[04-Nov-2025 15:01:44 UTC] === New Request ===
+[04-Nov-2025 15:01:44 UTC] Method: POST
+[04-Nov-2025 15:01:44 UTC] Action: signup
+[04-Nov-2025 15:01:44 UTC] POST data: Array
+(
+    [firstname] => Shagi
+    [lastname] => Borni
+    [phone] => 09876734456
+    [birthdate] => 2003-05-19
+    [suffix] => 
+    [gender] => other
+    [email] => shagi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:01:44 UTC] Processing signup request
+[04-Nov-2025 15:01:44 UTC] Validating data...
+[04-Nov-2025 15:01:44 UTC] User registration successful
+[04-Nov-2025 15:02:18 UTC] === New Request ===
+[04-Nov-2025 15:02:18 UTC] Method: POST
+[04-Nov-2025 15:02:18 UTC] Action: login
+[04-Nov-2025 15:02:18 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:02:18 UTC] === New Request ===
+[04-Nov-2025 15:02:18 UTC] Method: POST
+[04-Nov-2025 15:02:18 UTC] Action: login
+[04-Nov-2025 15:02:18 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:02:18 UTC] === New Request ===
+[04-Nov-2025 15:02:18 UTC] === New Request ===
+[04-Nov-2025 15:02:18 UTC] Method: POST
+[04-Nov-2025 15:02:18 UTC] Method: POST
+[04-Nov-2025 15:02:18 UTC] Action: login
+[04-Nov-2025 15:02:18 UTC] Action: login
+[04-Nov-2025 15:02:18 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:02:18 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:26:58 UTC] === New Request ===
+[04-Nov-2025 15:26:58 UTC] === New Request ===
+[04-Nov-2025 15:26:58 UTC] Method: POST
+[04-Nov-2025 15:26:58 UTC] Method: POST
+[04-Nov-2025 15:26:58 UTC] Action: login
+[04-Nov-2025 15:26:58 UTC] Action: login
+[04-Nov-2025 15:26:58 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:26:58 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:29:13 UTC] === New Request ===
+[04-Nov-2025 15:29:13 UTC] Method: POST
+[04-Nov-2025 15:29:13 UTC] Action: signup
+[04-Nov-2025 15:29:13 UTC] POST data: Array
+(
+    [firstname] => Annick
+    [lastname] => Loi
+    [phone] => 09374567890
+    [birthdate] => 2003-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => loi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:29:13 UTC] Processing signup request
+[04-Nov-2025 15:29:13 UTC] Validating data...
+[04-Nov-2025 15:29:13 UTC] User registration successful
+[04-Nov-2025 15:29:26 UTC] === New Request ===
+[04-Nov-2025 15:29:26 UTC] Method: POST
+[04-Nov-2025 15:29:26 UTC] Action: signup
+[04-Nov-2025 15:29:26 UTC] POST data: Array
+(
+    [firstname] => Annick
+    [lastname] => Loi
+    [phone] => 09374567890
+    [birthdate] => 2003-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => loi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:29:26 UTC] Processing signup request
+[04-Nov-2025 15:29:26 UTC] Validating data...
+[04-Nov-2025 15:29:26 UTC] Email already exists: loi@yahoo.com
+[04-Nov-2025 15:29:26 UTC] === New Request ===
+[04-Nov-2025 15:29:26 UTC] Method: POST
+[04-Nov-2025 15:29:26 UTC] Action: signup
+[04-Nov-2025 15:29:26 UTC] POST data: Array
+(
+    [firstname] => Annick
+    [lastname] => Loi
+    [phone] => 09374567890
+    [birthdate] => 2003-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => loi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:29:26 UTC] Processing signup request
+[04-Nov-2025 15:29:26 UTC] Validating data...
+[04-Nov-2025 15:29:26 UTC] Email already exists: loi@yahoo.com
+[04-Nov-2025 15:29:26 UTC] === New Request ===
+[04-Nov-2025 15:29:26 UTC] Method: POST
+[04-Nov-2025 15:29:26 UTC] Action: signup
+[04-Nov-2025 15:29:26 UTC] POST data: Array
+(
+    [firstname] => Annick
+    [lastname] => Loi
+    [phone] => 09374567890
+    [birthdate] => 2003-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => loi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:29:26 UTC] Processing signup request
+[04-Nov-2025 15:29:26 UTC] Validating data...
+[04-Nov-2025 15:29:26 UTC] Email already exists: loi@yahoo.com
+[04-Nov-2025 15:29:26 UTC] === New Request ===
+[04-Nov-2025 15:29:26 UTC] Method: POST
+[04-Nov-2025 15:29:26 UTC] Action: signup
+[04-Nov-2025 15:29:26 UTC] POST data: Array
+(
+    [firstname] => Annick
+    [lastname] => Loi
+    [phone] => 09374567890
+    [birthdate] => 2003-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => loi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 15:29:26 UTC] Processing signup request
+[04-Nov-2025 15:29:26 UTC] Validating data...
+[04-Nov-2025 15:29:26 UTC] Email already exists: loi@yahoo.com
+[04-Nov-2025 16:01:48 UTC] === New Request ===
+[04-Nov-2025 16:01:48 UTC] Method: POST
+[04-Nov-2025 16:01:48 UTC] Action: signup
+[04-Nov-2025 16:01:48 UTC] POST data: Array
+(
+    [firstname] => Mauri
+    [lastname] => Loui
+    [phone] => 09123456789
+    [birthdate] => 2004-04-23
+    [suffix] => 
+    [email] => mauri@yahoo.com
+    [password] => 12345678eM@
+    [gender] => other
+)
+
+[04-Nov-2025 16:01:48 UTC] Processing signup request
+[04-Nov-2025 16:01:48 UTC] Validating data...
+[04-Nov-2025 16:01:48 UTC] User registration successful
+[04-Nov-2025 16:02:17 UTC] === New Request ===
+[04-Nov-2025 16:02:17 UTC] Method: POST
+[04-Nov-2025 16:02:17 UTC] Action: login
+[04-Nov-2025 16:02:17 UTC] POST data: Array
+(
+    [email] => mauri@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 16:02:17 UTC] === New Request ===
+[04-Nov-2025 16:02:17 UTC] Method: POST
+[04-Nov-2025 16:02:17 UTC] Action: login
+[04-Nov-2025 16:02:17 UTC] POST data: Array
+(
+    [email] => mauri@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 16:02:46 UTC] === New Request ===
+[04-Nov-2025 16:02:46 UTC] === New Request ===
+[04-Nov-2025 16:02:46 UTC] Method: POST
+[04-Nov-2025 16:02:46 UTC] Method: POST
+[04-Nov-2025 16:02:46 UTC] Action: login
+[04-Nov-2025 16:02:46 UTC] Action: login
+[04-Nov-2025 16:02:46 UTC] POST data: Array
+(
+    [email] => mauri@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 16:02:46 UTC] POST data: Array
+(
+    [email] => mauri@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 16:07:29 UTC] === New Request ===
+[04-Nov-2025 16:07:29 UTC] Method: POST
+[04-Nov-2025 16:07:29 UTC] Action: signup
+[04-Nov-2025 16:07:29 UTC] POST data: Array
+(
+    [firstname] => Jewel
+    [lastname] => Alleje
+    [phone] => 09107656423
+    [birthdate] => 2004-12-04
+    [suffix] => 
+    [email] => jewel@yahoo.com
+    [password] => 12345678eM@
+    [gender] => female
+)
+
+[04-Nov-2025 16:07:29 UTC] Processing signup request
+[04-Nov-2025 16:07:29 UTC] Validating data...
+[04-Nov-2025 16:07:29 UTC] User registration successful
+[04-Nov-2025 16:08:06 UTC] === New Request ===
+[04-Nov-2025 16:08:06 UTC] Method: POST
+[04-Nov-2025 16:08:06 UTC] Action: login
+[04-Nov-2025 16:08:06 UTC] POST data: Array
+(
+    [email] => jewel@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 16:08:06 UTC] === New Request ===
+[04-Nov-2025 16:08:06 UTC] Method: POST
+[04-Nov-2025 16:08:06 UTC] Action: login
+[04-Nov-2025 16:08:06 UTC] POST data: Array
+(
+    [email] => jewel@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 16:20:34 UTC] === New Request ===
+[04-Nov-2025 16:20:34 UTC] Method: POST
+[04-Nov-2025 16:20:34 UTC] Action: login
+[04-Nov-2025 16:20:34 UTC] POST data: Array
+(
+    [email] => jewel@yahoo.com
+    [password] => 12345677
+)
+
+[04-Nov-2025 16:20:34 UTC] === New Request ===
+[04-Nov-2025 16:20:34 UTC] Method: POST
+[04-Nov-2025 16:20:34 UTC] Action: login
+[04-Nov-2025 16:20:34 UTC] POST data: Array
+(
+    [email] => jewel@yahoo.com
+    [password] => 12345677
+)
+
+[04-Nov-2025 16:20:48 UTC] === New Request ===
+[04-Nov-2025 16:20:48 UTC] Method: POST
+[04-Nov-2025 16:20:48 UTC] Action: login
+[04-Nov-2025 16:20:48 UTC] POST data: Array
+(
+    [email] => jewel@yahoo.com
+    [password] => 12345677
+)
+
+[04-Nov-2025 16:20:48 UTC] === New Request ===
+[04-Nov-2025 16:20:48 UTC] Method: POST
+[04-Nov-2025 16:20:48 UTC] Action: login
+[04-Nov-2025 16:20:48 UTC] POST data: Array
+(
+    [email] => jewel@yahoo.com
+    [password] => 12345677
+)
+
+[04-Nov-2025 16:21:24 UTC] === New Request ===
+[04-Nov-2025 16:21:24 UTC] Method: POST
+[04-Nov-2025 16:21:24 UTC] Action: signup
+[04-Nov-2025 16:21:24 UTC] POST data: Array
+(
+    [firstname] => sdsdssdsd
+    [lastname] => sdsdsd
+    [phone] => 20932839843
+    [birthdate] => 2003-09-29
+    [suffix] => 
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+    [gender] => female
+)
+
+[04-Nov-2025 16:21:24 UTC] Processing signup request
+[04-Nov-2025 16:21:24 UTC] Validating data...
+[04-Nov-2025 16:21:24 UTC] Email already exists: emem@yahoo.com
+[04-Nov-2025 16:22:41 UTC] === New Request ===
+[04-Nov-2025 16:22:41 UTC] Method: POST
+[04-Nov-2025 16:22:41 UTC] Action: signup
+[04-Nov-2025 16:22:41 UTC] POST data: Array
+(
+    [firstname] => elkwew
+    [lastname] => wkwek
+    [phone] => 09128364789
+    [birthdate] => 2006-12-03
+    [suffix] => 
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+    [gender] => female
+)
+
+[04-Nov-2025 16:22:41 UTC] Processing signup request
+[04-Nov-2025 16:22:41 UTC] Validating data...
+[04-Nov-2025 16:22:41 UTC] Email already exists: emem@yahoo.com
+[04-Nov-2025 16:22:49 UTC] === New Request ===
+[04-Nov-2025 16:22:49 UTC] Method: POST
+[04-Nov-2025 16:22:49 UTC] Action: login
+[04-Nov-2025 16:22:49 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 16:22:49 UTC] === New Request ===
+[04-Nov-2025 16:22:49 UTC] Method: POST
+[04-Nov-2025 16:22:49 UTC] Action: login
+[04-Nov-2025 16:22:49 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 16:23:25 UTC] === New Request ===
+[04-Nov-2025 16:23:25 UTC] Method: POST
+[04-Nov-2025 16:23:25 UTC] Action: login
+[04-Nov-2025 16:23:25 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 16:23:25 UTC] === New Request ===
+[04-Nov-2025 16:23:25 UTC] Method: POST
+[04-Nov-2025 16:23:25 UTC] Action: login
+[04-Nov-2025 16:23:25 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 05:54:35 UTC] === New Request ===
+[05-Nov-2025 05:54:35 UTC] === New Request ===
+[05-Nov-2025 05:54:35 UTC] Method: POST
+[05-Nov-2025 05:54:35 UTC] Method: POST
+[05-Nov-2025 05:54:35 UTC] Action: login
+[05-Nov-2025 05:54:35 UTC] Action: login
+[05-Nov-2025 05:54:35 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 05:54:35 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 13:39:17 UTC] === New Request ===
+[05-Nov-2025 13:39:17 UTC] Method: POST
+[05-Nov-2025 13:39:17 UTC] Action: login
+[05-Nov-2025 13:39:17 UTC] POST data: Array
+(
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 13:39:17 UTC] Login attempt for: meme@yahoo.com
+[05-Nov-2025 13:39:17 UTC] Login query returned rows: 1
+[05-Nov-2025 13:39:17 UTC] Stored password hash length: 60
+[05-Nov-2025 13:39:29 UTC] === New Request ===
+[05-Nov-2025 13:39:29 UTC] Method: POST
+[05-Nov-2025 13:39:29 UTC] Action: login
+[05-Nov-2025 13:39:29 UTC] POST data: Array
+(
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 13:39:29 UTC] Login attempt for: meme@yahoo.com
+[05-Nov-2025 13:39:29 UTC] Login query returned rows: 1
+[05-Nov-2025 13:39:29 UTC] Stored password hash length: 60
+[05-Nov-2025 13:39:29 UTC] === New Request ===
+[05-Nov-2025 13:39:29 UTC] Method: POST
+[05-Nov-2025 13:39:29 UTC] Action: login
+[05-Nov-2025 13:39:29 UTC] POST data: Array
+(
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 13:39:29 UTC] Login attempt for: meme@yahoo.com
+[05-Nov-2025 13:39:29 UTC] Login query returned rows: 1
+[05-Nov-2025 13:39:29 UTC] Stored password hash length: 60
+[05-Nov-2025 13:40:22 UTC] === New Request ===
+[05-Nov-2025 13:40:22 UTC] Method: POST
+[05-Nov-2025 13:40:22 UTC] Action: login
+[05-Nov-2025 13:40:22 UTC] POST data: Array
+(
+    [email] => admin@admin.com
+    [password] => Admin@123
+)
+
+[05-Nov-2025 13:40:22 UTC] Login attempt for: admin@admin.com
+[05-Nov-2025 13:40:22 UTC] Login query returned rows: 1
+[05-Nov-2025 13:40:22 UTC] Stored password hash length: 60
+[05-Nov-2025 13:40:22 UTC] === New Request ===
+[05-Nov-2025 13:40:22 UTC] Method: POST
+[05-Nov-2025 13:40:22 UTC] Action: login
+[05-Nov-2025 13:40:22 UTC] POST data: Array
+(
+    [email] => admin@admin.com
+    [password] => Admin@123
+)
+
+[05-Nov-2025 13:40:22 UTC] Login attempt for: admin@admin.com
+[05-Nov-2025 13:40:22 UTC] Login query returned rows: 1
+[05-Nov-2025 13:40:22 UTC] Stored password hash length: 60
+[05-Nov-2025 14:12:48 UTC] === New Request ===
+[05-Nov-2025 14:12:48 UTC] === New Request ===
+[05-Nov-2025 14:12:48 UTC] Method: POST
+[05-Nov-2025 14:12:48 UTC] Method: POST
+[05-Nov-2025 14:12:48 UTC] Action: login
+[05-Nov-2025 14:12:48 UTC] Action: login
+[05-Nov-2025 14:12:48 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 14:12:48 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 14:12:48 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 14:12:48 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 14:12:48 UTC] Login query returned rows: 1
+[05-Nov-2025 14:12:48 UTC] Login query returned rows: 1
+[05-Nov-2025 14:12:48 UTC] Stored password hash length: 60
+[05-Nov-2025 14:12:48 UTC] Stored password hash length: 60
+[05-Nov-2025 15:30:05 UTC] === New Request ===
+[05-Nov-2025 15:30:05 UTC] === New Request ===
+[05-Nov-2025 15:30:05 UTC] Method: POST
+[05-Nov-2025 15:30:05 UTC] Method: POST
+[05-Nov-2025 15:30:05 UTC] Action: login
+[05-Nov-2025 15:30:05 UTC] Action: login
+[05-Nov-2025 15:30:05 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:30:05 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:30:05 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:30:05 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:30:05 UTC] Login query returned rows: 1
+[05-Nov-2025 15:30:05 UTC] Login query returned rows: 1
+[05-Nov-2025 15:30:05 UTC] Stored password hash length: 60
+[05-Nov-2025 15:30:05 UTC] Stored password hash length: 60
+[05-Nov-2025 15:32:40 UTC] === New Request ===
+[05-Nov-2025 15:32:40 UTC] Method: POST
+[05-Nov-2025 15:32:40 UTC] Action: login
+[05-Nov-2025 15:32:40 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:32:40 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:32:40 UTC] Login query returned rows: 1
+[05-Nov-2025 15:32:40 UTC] Stored password hash length: 60
+[05-Nov-2025 15:32:40 UTC] === New Request ===
+[05-Nov-2025 15:32:40 UTC] Method: POST
+[05-Nov-2025 15:32:40 UTC] Action: login
+[05-Nov-2025 15:32:40 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:32:40 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:32:40 UTC] Login query returned rows: 1
+[05-Nov-2025 15:32:40 UTC] Stored password hash length: 60
+[05-Nov-2025 15:32:50 UTC] === New Request ===
+[05-Nov-2025 15:32:50 UTC] === New Request ===
+[05-Nov-2025 15:32:50 UTC] Method: POST
+[05-Nov-2025 15:32:50 UTC] Method: POST
+[05-Nov-2025 15:32:50 UTC] Action: login
+[05-Nov-2025 15:32:50 UTC] Action: login
+[05-Nov-2025 15:32:50 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:32:50 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:32:50 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:32:50 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:32:50 UTC] Login query returned rows: 1
+[05-Nov-2025 15:32:50 UTC] Login query returned rows: 1
+[05-Nov-2025 15:32:50 UTC] Stored password hash length: 60
+[05-Nov-2025 15:32:50 UTC] Stored password hash length: 60
+[05-Nov-2025 15:33:48 UTC] === New Request ===
+[05-Nov-2025 15:33:48 UTC] Method: POST
+[05-Nov-2025 15:33:48 UTC] Action: login
+[05-Nov-2025 15:33:48 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:33:48 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:33:48 UTC] Login query returned rows: 1
+[05-Nov-2025 15:33:48 UTC] Stored password hash length: 60
+[05-Nov-2025 15:33:48 UTC] === New Request ===
+[05-Nov-2025 15:33:48 UTC] Method: POST
+[05-Nov-2025 15:33:48 UTC] Action: login
+[05-Nov-2025 15:33:48 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:33:48 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:33:48 UTC] Login query returned rows: 1
+[05-Nov-2025 15:33:48 UTC] Stored password hash length: 60
+[05-Nov-2025 15:34:51 UTC] === New Request ===
+[05-Nov-2025 15:34:51 UTC] Method: POST
+[05-Nov-2025 15:34:51 UTC] Action: login
+[05-Nov-2025 15:34:51 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:34:51 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:34:51 UTC] Login query returned rows: 1
+[05-Nov-2025 15:34:51 UTC] Stored password hash length: 60
+[05-Nov-2025 15:34:51 UTC] === New Request ===
+[05-Nov-2025 15:34:51 UTC] Method: POST
+[05-Nov-2025 15:34:51 UTC] Action: login
+[05-Nov-2025 15:34:51 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:34:51 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:34:51 UTC] Login query returned rows: 1
+[05-Nov-2025 15:34:51 UTC] Stored password hash length: 60
+[05-Nov-2025 15:37:04 UTC] === New Request ===
+[05-Nov-2025 15:37:04 UTC] === New Request ===
+[05-Nov-2025 15:37:04 UTC] Method: POST
+[05-Nov-2025 15:37:04 UTC] Method: POST
+[05-Nov-2025 15:37:04 UTC] Action: login
+[05-Nov-2025 15:37:04 UTC] Action: login
+[05-Nov-2025 15:37:04 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:37:04 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:37:04 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:37:04 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:37:04 UTC] Login query returned rows: 1
+[05-Nov-2025 15:37:04 UTC] Login query returned rows: 1
+[05-Nov-2025 15:37:04 UTC] Stored password hash length: 60
+[05-Nov-2025 15:37:04 UTC] Stored password hash length: 60
+[05-Nov-2025 15:37:41 UTC] === New Request ===
+[05-Nov-2025 15:37:41 UTC] Method: POST
+[05-Nov-2025 15:37:41 UTC] Action: login
+[05-Nov-2025 15:37:41 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:37:41 UTC] === New Request ===
+[05-Nov-2025 15:37:41 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:37:41 UTC] Method: POST
+[05-Nov-2025 15:37:41 UTC] Action: login
+[05-Nov-2025 15:37:41 UTC] Login query returned rows: 1
+[05-Nov-2025 15:37:41 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:37:41 UTC] Stored password hash length: 60
+[05-Nov-2025 15:37:41 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:37:41 UTC] Login query returned rows: 1
+[05-Nov-2025 15:37:41 UTC] Stored password hash length: 60
+[05-Nov-2025 15:38:45 UTC] === New Request ===
+[05-Nov-2025 15:38:45 UTC] Method: POST
+[05-Nov-2025 15:38:45 UTC] Action: login
+[05-Nov-2025 15:38:45 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:38:45 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:38:45 UTC] Login query returned rows: 1
+[05-Nov-2025 15:38:45 UTC] Stored password hash length: 60
+[05-Nov-2025 15:38:45 UTC] === New Request ===
+[05-Nov-2025 15:38:45 UTC] Method: POST
+[05-Nov-2025 15:38:45 UTC] Action: login
+[05-Nov-2025 15:38:45 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:38:45 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:38:45 UTC] Login query returned rows: 1
+[05-Nov-2025 15:38:45 UTC] Stored password hash length: 60
+[05-Nov-2025 15:40:21 UTC] === New Request ===
+[05-Nov-2025 15:40:21 UTC] === New Request ===
+[05-Nov-2025 15:40:21 UTC] Method: POST
+[05-Nov-2025 15:40:21 UTC] Method: POST
+[05-Nov-2025 15:40:21 UTC] Action: login
+[05-Nov-2025 15:40:21 UTC] Action: login
+[05-Nov-2025 15:40:21 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:40:21 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:40:21 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:40:21 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:40:21 UTC] Login query returned rows: 1
+[05-Nov-2025 15:40:21 UTC] Login query returned rows: 1
+[05-Nov-2025 15:40:21 UTC] Stored password hash length: 60
+[05-Nov-2025 15:40:21 UTC] Stored password hash length: 60
+[05-Nov-2025 15:42:00 UTC] === New Request ===
+[05-Nov-2025 15:42:00 UTC] Method: POST
+[05-Nov-2025 15:42:00 UTC] Action: login
+[05-Nov-2025 15:42:00 UTC] POST data: Array
+(
+    [email] => admin@admin.com
+    [password] => Admin@123
+)
+
+[05-Nov-2025 15:42:00 UTC] Login attempt for: admin@admin.com
+[05-Nov-2025 15:42:00 UTC] Login query returned rows: 1
+[05-Nov-2025 15:42:00 UTC] Stored password hash length: 60
+[05-Nov-2025 15:42:00 UTC] === New Request ===
+[05-Nov-2025 15:42:00 UTC] Method: POST
+[05-Nov-2025 15:42:00 UTC] Action: login
+[05-Nov-2025 15:42:00 UTC] POST data: Array
+(
+    [email] => admin@admin.com
+    [password] => Admin@123
+)
+
+[05-Nov-2025 15:42:00 UTC] Login attempt for: admin@admin.com
+[05-Nov-2025 15:42:00 UTC] Login query returned rows: 1
+[05-Nov-2025 15:42:00 UTC] Stored password hash length: 60
+[05-Nov-2025 15:44:08 UTC] === New Request ===
+[05-Nov-2025 15:44:08 UTC] Method: POST
+[05-Nov-2025 15:44:08 UTC] Action: login
+[05-Nov-2025 15:44:08 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:44:08 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:44:08 UTC] Login query returned rows: 1
+[05-Nov-2025 15:44:08 UTC] Stored password hash length: 60
+[05-Nov-2025 15:44:08 UTC] === New Request ===
+[05-Nov-2025 15:44:08 UTC] Method: POST
+[05-Nov-2025 15:44:08 UTC] Action: login
+[05-Nov-2025 15:44:08 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:44:08 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:44:08 UTC] Login query returned rows: 1
+[05-Nov-2025 15:44:08 UTC] Stored password hash length: 60
+[05-Nov-2025 15:45:05 UTC] === New Request ===
+[05-Nov-2025 15:45:05 UTC] Method: POST
+[05-Nov-2025 15:45:05 UTC] Action: login
+[05-Nov-2025 15:45:05 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:45:05 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:45:05 UTC] === New Request ===
+[05-Nov-2025 15:45:05 UTC] Method: POST
+[05-Nov-2025 15:45:05 UTC] Login query returned rows: 1
+[05-Nov-2025 15:45:05 UTC] Action: login
+[05-Nov-2025 15:45:05 UTC] Stored password hash length: 60
+[05-Nov-2025 15:45:05 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:45:05 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:45:05 UTC] Login query returned rows: 1
+[05-Nov-2025 15:45:05 UTC] Stored password hash length: 60
+[05-Nov-2025 15:45:15 UTC] === New Request ===
+[05-Nov-2025 15:45:15 UTC] Method: POST
+[05-Nov-2025 15:45:15 UTC] Action: login
+[05-Nov-2025 15:45:15 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:45:15 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:45:15 UTC] Login query returned rows: 1
+[05-Nov-2025 15:45:15 UTC] Stored password hash length: 60
+[05-Nov-2025 15:45:15 UTC] === New Request ===
+[05-Nov-2025 15:45:15 UTC] Method: POST
+[05-Nov-2025 15:45:15 UTC] Action: login
+[05-Nov-2025 15:45:15 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:45:15 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:45:15 UTC] Login query returned rows: 1
+[05-Nov-2025 15:45:15 UTC] Stored password hash length: 60
+[05-Nov-2025 15:53:52 UTC] === New Request ===
+[05-Nov-2025 15:53:52 UTC] Method: GET
+[05-Nov-2025 15:53:52 UTC] Action: get_books
+[05-Nov-2025 15:53:52 UTC] POST data: Array
+(
+)
+
+[05-Nov-2025 15:55:07 UTC] === New Request ===
+[05-Nov-2025 15:55:07 UTC] Method: POST
+[05-Nov-2025 15:55:07 UTC] Action: login
+[05-Nov-2025 15:55:07 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:55:07 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:55:07 UTC] Login query returned rows: 1
+[05-Nov-2025 15:55:07 UTC] Stored password hash length: 60
+[05-Nov-2025 15:55:07 UTC] === New Request ===
+[05-Nov-2025 15:55:07 UTC] Method: POST
+[05-Nov-2025 15:55:07 UTC] Action: login
+[05-Nov-2025 15:55:07 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 15:55:07 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 15:55:07 UTC] Login query returned rows: 1
+[05-Nov-2025 15:55:07 UTC] Stored password hash length: 60
+[05-Nov-2025 16:01:14 UTC] === New Request ===
+[05-Nov-2025 16:01:14 UTC] === New Request ===
+[05-Nov-2025 16:01:14 UTC] Method: POST
+[05-Nov-2025 16:01:14 UTC] Method: POST
+[05-Nov-2025 16:01:14 UTC] Action: login
+[05-Nov-2025 16:01:14 UTC] Action: login
+[05-Nov-2025 16:01:14 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:01:14 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:01:14 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:01:14 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:01:14 UTC] Login query returned rows: 1
+[05-Nov-2025 16:01:14 UTC] Login query returned rows: 1
+[05-Nov-2025 16:01:14 UTC] Stored password hash length: 60
+[05-Nov-2025 16:01:14 UTC] Stored password hash length: 60
+[05-Nov-2025 16:01:24 UTC] === New Request ===
+[05-Nov-2025 16:01:24 UTC] Method: POST
+[05-Nov-2025 16:01:24 UTC] Action: login
+[05-Nov-2025 16:01:24 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:01:24 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:01:24 UTC] Login query returned rows: 1
+[05-Nov-2025 16:01:24 UTC] Stored password hash length: 60
+[05-Nov-2025 16:01:24 UTC] === New Request ===
+[05-Nov-2025 16:01:24 UTC] Method: POST
+[05-Nov-2025 16:01:24 UTC] Action: login
+[05-Nov-2025 16:01:24 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:01:24 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:01:24 UTC] Login query returned rows: 1
+[05-Nov-2025 16:01:24 UTC] Stored password hash length: 60
+[05-Nov-2025 16:05:35 UTC] === New Request ===
+[05-Nov-2025 16:05:35 UTC] Method: POST
+[05-Nov-2025 16:05:35 UTC] Action: login
+[05-Nov-2025 16:05:35 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:05:35 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:05:35 UTC] Login query returned rows: 1
+[05-Nov-2025 16:05:35 UTC] Stored password hash length: 60
+[05-Nov-2025 16:11:46 UTC] === New Request ===
+[05-Nov-2025 16:11:46 UTC] Method: POST
+[05-Nov-2025 16:11:46 UTC] Action: login
+[05-Nov-2025 16:11:46 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:11:46 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:11:46 UTC] Login query returned rows: 1
+[05-Nov-2025 16:11:46 UTC] Stored password hash length: 60
+[05-Nov-2025 16:22:48 UTC] === New Request ===
+[05-Nov-2025 16:22:48 UTC] Method: POST
+[05-Nov-2025 16:22:48 UTC] Action: login
+[05-Nov-2025 16:22:48 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:22:48 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:22:48 UTC] Login query returned rows: 1
+[05-Nov-2025 16:22:48 UTC] Stored password hash length: 60
+[05-Nov-2025 16:39:22 UTC] === New Request ===
+[05-Nov-2025 16:39:22 UTC] === New Request ===
+[05-Nov-2025 16:39:22 UTC] Method: POST
+[05-Nov-2025 16:39:22 UTC] Action: login
+[05-Nov-2025 16:39:22 UTC] Method: POST
+[05-Nov-2025 16:39:22 UTC] Action: login
+[05-Nov-2025 16:39:22 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:39:22 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:39:22 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:39:22 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:39:22 UTC] Login query returned rows: 1
+[05-Nov-2025 16:39:22 UTC] Login query returned rows: 1
+[05-Nov-2025 16:39:22 UTC] Stored password hash length: 60
+[05-Nov-2025 16:39:22 UTC] Stored password hash length: 60
+[05-Nov-2025 16:47:58 UTC] === New Request ===
+[05-Nov-2025 16:47:58 UTC] Method: POST
+[05-Nov-2025 16:47:58 UTC] Action: login
+[05-Nov-2025 16:47:58 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:47:58 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:47:58 UTC] Login query returned rows: 1
+[05-Nov-2025 16:47:58 UTC] Stored password hash length: 60
+[05-Nov-2025 16:47:58 UTC] === New Request ===
+[05-Nov-2025 16:47:58 UTC] Method: POST
+[05-Nov-2025 16:47:58 UTC] Action: login
+[05-Nov-2025 16:47:58 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:47:58 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:47:58 UTC] Login query returned rows: 1
+[05-Nov-2025 16:47:58 UTC] Stored password hash length: 60
+[05-Nov-2025 16:49:01 UTC] === New Request ===
+[05-Nov-2025 16:49:01 UTC] Method: POST
+[05-Nov-2025 16:49:01 UTC] Action: login
+[05-Nov-2025 16:49:01 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:49:01 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:49:01 UTC] Login query returned rows: 1
+[05-Nov-2025 16:49:01 UTC] Stored password hash length: 60
+[05-Nov-2025 16:49:01 UTC] === New Request ===
+[05-Nov-2025 16:49:01 UTC] Method: POST
+[05-Nov-2025 16:49:01 UTC] Action: login
+[05-Nov-2025 16:49:01 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 16:49:01 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 16:49:01 UTC] Login query returned rows: 1
+[05-Nov-2025 16:49:01 UTC] Stored password hash length: 60
+[05-Nov-2025 17:21:20 UTC] === New Request ===
+[05-Nov-2025 17:21:20 UTC] === New Request ===
+[05-Nov-2025 17:21:20 UTC] Method: POST
+[05-Nov-2025 17:21:20 UTC] Method: POST
+[05-Nov-2025 17:21:20 UTC] Action: login
+[05-Nov-2025 17:21:20 UTC] Action: login
+[05-Nov-2025 17:21:20 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 17:21:20 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 17:21:20 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 17:21:20 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 17:21:21 UTC] Login query returned rows: 1
+[05-Nov-2025 17:21:21 UTC] Login query returned rows: 1
+[05-Nov-2025 17:21:21 UTC] Stored password hash length: 60
+[05-Nov-2025 17:21:21 UTC] Stored password hash length: 60
+[05-Nov-2025 17:49:06 UTC] === New Request ===
+[05-Nov-2025 17:49:06 UTC] Method: GET
+[05-Nov-2025 17:49:06 UTC] Action: get_user
+[05-Nov-2025 17:49:06 UTC] POST data: Array
+(
+)
+
+[05-Nov-2025 17:49:10 UTC] === New Request ===
+[05-Nov-2025 17:49:10 UTC] Method: POST
+[05-Nov-2025 17:49:10 UTC] Action: login
+[05-Nov-2025 17:49:10 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 17:49:10 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 17:49:10 UTC] Login query returned rows: 1
+[05-Nov-2025 17:49:10 UTC] Stored password hash length: 60
+[05-Nov-2025 17:49:10 UTC] === New Request ===
+[05-Nov-2025 17:49:10 UTC] Method: POST
+[05-Nov-2025 17:49:10 UTC] Action: login
+[05-Nov-2025 17:49:10 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 17:49:10 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 17:49:10 UTC] Login query returned rows: 1
+[05-Nov-2025 17:49:10 UTC] Stored password hash length: 60
+[05-Nov-2025 17:54:20 UTC] === New Request ===
+[05-Nov-2025 17:54:20 UTC] Method: GET
+[05-Nov-2025 17:54:20 UTC] Action: get_user
+[05-Nov-2025 17:54:20 UTC] POST data: Array
+(
+)
+
+[05-Nov-2025 17:54:22 UTC] === New Request ===
+[05-Nov-2025 17:54:22 UTC] Method: POST
+[05-Nov-2025 17:54:22 UTC] Action: login
+[05-Nov-2025 17:54:22 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 17:54:22 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 17:54:22 UTC] Login query returned rows: 1
+[05-Nov-2025 17:54:22 UTC] Stored password hash length: 60
+[05-Nov-2025 17:54:22 UTC] === New Request ===
+[05-Nov-2025 17:54:22 UTC] Method: POST
+[05-Nov-2025 17:54:22 UTC] Action: login
+[05-Nov-2025 17:54:22 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 17:54:22 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 17:54:22 UTC] Login query returned rows: 1
+[05-Nov-2025 17:54:22 UTC] Stored password hash length: 60
+[05-Nov-2025 18:58:55 UTC] === New Request ===
+[05-Nov-2025 18:58:55 UTC] Method: GET
+[05-Nov-2025 18:58:55 UTC] Action: get_user
+[05-Nov-2025 18:58:55 UTC] POST data: Array
+(
+)
+
+[05-Nov-2025 18:59:09 UTC] === New Request ===
+[05-Nov-2025 18:59:09 UTC] Method: POST
+[05-Nov-2025 18:59:09 UTC] Action: login
+[05-Nov-2025 18:59:09 UTC] === New Request ===
+[05-Nov-2025 18:59:09 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 18:59:09 UTC] Method: POST
+[05-Nov-2025 18:59:09 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 18:59:09 UTC] Action: login
+[05-Nov-2025 18:59:09 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 18:59:09 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 18:59:09 UTC] Login query returned rows: 1
+[05-Nov-2025 18:59:09 UTC] Stored password hash length: 60
+[05-Nov-2025 18:59:09 UTC] Login query returned rows: 1
+[05-Nov-2025 18:59:09 UTC] Stored password hash length: 60
+[05-Nov-2025 19:17:32 UTC] === New Request ===
+[05-Nov-2025 19:17:32 UTC] Method: POST
+[05-Nov-2025 19:17:32 UTC] === New Request ===
+[05-Nov-2025 19:17:32 UTC] Action: login
+[05-Nov-2025 19:17:32 UTC] Method: POST
+[05-Nov-2025 19:17:32 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:17:32 UTC] Action: login
+[05-Nov-2025 19:17:32 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:17:32 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:17:32 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:17:32 UTC] Login query returned rows: 1
+[05-Nov-2025 19:17:32 UTC] Login query returned rows: 1
+[05-Nov-2025 19:17:32 UTC] Stored password hash length: 60
+[05-Nov-2025 19:17:32 UTC] Stored password hash length: 60
+[05-Nov-2025 19:31:39 UTC] === New Request ===
+[05-Nov-2025 19:31:39 UTC] Method: POST
+[05-Nov-2025 19:31:39 UTC] Action: login
+[05-Nov-2025 19:31:39 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:31:39 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:31:39 UTC] Login query returned rows: 1
+[05-Nov-2025 19:31:39 UTC] Stored password hash length: 60
+[05-Nov-2025 19:31:39 UTC] === New Request ===
+[05-Nov-2025 19:31:40 UTC] Method: POST
+[05-Nov-2025 19:31:40 UTC] Action: login
+[05-Nov-2025 19:31:40 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:31:40 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:31:40 UTC] Login query returned rows: 1
+[05-Nov-2025 19:31:40 UTC] Stored password hash length: 60
+[05-Nov-2025 19:31:42 UTC] === New Request ===
+[05-Nov-2025 19:31:42 UTC] Method: GET
+[05-Nov-2025 19:31:46 UTC] === New Request ===
+[05-Nov-2025 19:31:46 UTC] Method: POST
+[05-Nov-2025 19:31:46 UTC] Action: login
+[05-Nov-2025 19:31:46 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:31:46 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:31:46 UTC] Login query returned rows: 1
+[05-Nov-2025 19:31:46 UTC] Stored password hash length: 60
+[05-Nov-2025 19:31:46 UTC] === New Request ===
+[05-Nov-2025 19:31:46 UTC] Method: POST
+[05-Nov-2025 19:31:46 UTC] Action: login
+[05-Nov-2025 19:31:46 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:31:46 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:31:46 UTC] Login query returned rows: 1
+[05-Nov-2025 19:31:46 UTC] Stored password hash length: 60
+[05-Nov-2025 19:31:48 UTC] === New Request ===
+[05-Nov-2025 19:31:48 UTC] Method: GET
+[05-Nov-2025 19:31:51 UTC] === New Request ===
+[05-Nov-2025 19:31:51 UTC] Method: POST
+[05-Nov-2025 19:31:51 UTC] Action: login
+[05-Nov-2025 19:31:51 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:31:51 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:31:51 UTC] Login query returned rows: 1
+[05-Nov-2025 19:31:51 UTC] Stored password hash length: 60
+[05-Nov-2025 19:31:51 UTC] === New Request ===
+[05-Nov-2025 19:31:51 UTC] Method: POST
+[05-Nov-2025 19:31:51 UTC] Action: login
+[05-Nov-2025 19:31:51 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:31:51 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:31:51 UTC] Login query returned rows: 1
+[05-Nov-2025 19:31:51 UTC] Stored password hash length: 60
+[05-Nov-2025 19:31:53 UTC] === New Request ===
+[05-Nov-2025 19:31:53 UTC] Method: GET
+[05-Nov-2025 19:40:35 UTC] === New Request ===
+[05-Nov-2025 19:40:35 UTC] Method: POST
+[05-Nov-2025 19:40:35 UTC] Action: login
+[05-Nov-2025 19:40:35 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:40:35 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:40:35 UTC] Login query returned rows: 1
+[05-Nov-2025 19:40:35 UTC] Stored password hash length: 60
+[05-Nov-2025 19:40:35 UTC] === New Request ===
+[05-Nov-2025 19:40:35 UTC] Method: POST
+[05-Nov-2025 19:40:35 UTC] Action: login
+[05-Nov-2025 19:40:35 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:40:35 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:40:35 UTC] Login query returned rows: 1
+[05-Nov-2025 19:40:35 UTC] Stored password hash length: 60
+[05-Nov-2025 19:40:37 UTC] === New Request ===
+[05-Nov-2025 19:40:37 UTC] Method: GET
+[05-Nov-2025 19:44:02 UTC] === New Request ===
+[05-Nov-2025 19:44:02 UTC] Method: GET
+[05-Nov-2025 19:49:57 UTC] === New Request ===
+[05-Nov-2025 19:49:57 UTC] Method: POST
+[05-Nov-2025 19:49:57 UTC] Action: login
+[05-Nov-2025 19:49:57 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:49:57 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:49:57 UTC] Login query returned rows: 1
+[05-Nov-2025 19:49:57 UTC] Stored password hash length: 60
+[05-Nov-2025 19:49:57 UTC] === New Request ===
+[05-Nov-2025 19:49:57 UTC] Method: POST
+[05-Nov-2025 19:49:57 UTC] Action: login
+[05-Nov-2025 19:49:57 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:49:57 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:49:57 UTC] Login query returned rows: 1
+[05-Nov-2025 19:49:57 UTC] Stored password hash length: 60
+[05-Nov-2025 19:49:59 UTC] === New Request ===
+[05-Nov-2025 19:49:59 UTC] Method: GET
+[05-Nov-2025 19:50:26 UTC] === New Request ===
+[05-Nov-2025 19:50:26 UTC] Method: GET
+[05-Nov-2025 19:50:28 UTC] === New Request ===
+[05-Nov-2025 19:50:28 UTC] Method: POST
+[05-Nov-2025 19:50:28 UTC] Action: login
+[05-Nov-2025 19:50:28 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:50:28 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:50:28 UTC] Login query returned rows: 1
+[05-Nov-2025 19:50:28 UTC] Stored password hash length: 60
+[05-Nov-2025 19:50:28 UTC] === New Request ===
+[05-Nov-2025 19:50:28 UTC] Method: POST
+[05-Nov-2025 19:50:28 UTC] Action: login
+[05-Nov-2025 19:50:28 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:50:28 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:50:28 UTC] Login query returned rows: 1
+[05-Nov-2025 19:50:28 UTC] Stored password hash length: 60
+[05-Nov-2025 19:50:30 UTC] === New Request ===
+[05-Nov-2025 19:50:30 UTC] Method: GET
+[05-Nov-2025 19:53:40 UTC] === New Request ===
+[05-Nov-2025 19:53:40 UTC] Method: GET
+[05-Nov-2025 19:53:51 UTC] === New Request ===
+[05-Nov-2025 19:53:51 UTC] Method: GET
+[05-Nov-2025 19:58:33 UTC] === New Request ===
+[05-Nov-2025 19:58:33 UTC] Method: GET
+[05-Nov-2025 19:58:36 UTC] === New Request ===
+[05-Nov-2025 19:58:36 UTC] Method: POST
+[05-Nov-2025 19:58:36 UTC] Action: login
+[05-Nov-2025 19:58:36 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:58:36 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:58:36 UTC] Login query returned rows: 1
+[05-Nov-2025 19:58:36 UTC] Stored password hash length: 60
+[05-Nov-2025 19:58:36 UTC] === New Request ===
+[05-Nov-2025 19:58:36 UTC] Method: POST
+[05-Nov-2025 19:58:36 UTC] Action: login
+[05-Nov-2025 19:58:36 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[05-Nov-2025 19:58:36 UTC] Login attempt for: emem@yahoo.com
+[05-Nov-2025 19:58:36 UTC] Login query returned rows: 1
+[05-Nov-2025 19:58:36 UTC] Stored password hash length: 60
+[05-Nov-2025 19:58:38 UTC] === New Request ===
+[05-Nov-2025 19:58:38 UTC] Method: GET
+[08-Nov-2025 05:43:29 UTC] === New Request ===
+[08-Nov-2025 05:43:29 UTC] === New Request ===
+[08-Nov-2025 05:43:29 UTC] Method: POST
+[08-Nov-2025 05:43:29 UTC] Method: POST
+[08-Nov-2025 05:43:29 UTC] Action: login
+[08-Nov-2025 05:43:29 UTC] Action: login
+[08-Nov-2025 05:43:29 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[08-Nov-2025 05:43:29 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[08-Nov-2025 05:43:29 UTC] Login attempt for: emem@yahoo.com
+[08-Nov-2025 05:43:29 UTC] Login attempt for: emem@yahoo.com
+[08-Nov-2025 05:43:29 UTC] Login query returned rows: 1
+[08-Nov-2025 05:43:29 UTC] Login query returned rows: 1
+[08-Nov-2025 05:43:29 UTC] Stored password hash length: 60
+[08-Nov-2025 05:43:29 UTC] Stored password hash length: 60
+[08-Nov-2025 06:59:08 UTC] === New Request ===
+[08-Nov-2025 06:59:08 UTC] === New Request ===
+[08-Nov-2025 06:59:08 UTC] Method: POST
+[08-Nov-2025 06:59:08 UTC] Method: POST
+[08-Nov-2025 06:59:08 UTC] Action: login
+[08-Nov-2025 06:59:08 UTC] Action: login
+[08-Nov-2025 06:59:08 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[08-Nov-2025 06:59:08 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[08-Nov-2025 06:59:08 UTC] Login attempt for: emem@yahoo.com
+[08-Nov-2025 06:59:08 UTC] Login attempt for: emem@yahoo.com
+[08-Nov-2025 06:59:08 UTC] Login query returned rows: 1
+[08-Nov-2025 06:59:08 UTC] Login query returned rows: 1
+[08-Nov-2025 06:59:08 UTC] Stored password hash length: 60
+[08-Nov-2025 06:59:08 UTC] Stored password hash length: 60
+[08-Nov-2025 07:00:38 UTC] === New Request ===
+[08-Nov-2025 07:00:38 UTC] Method: POST
+[08-Nov-2025 07:00:38 UTC] Action: login
+[08-Nov-2025 07:00:38 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[08-Nov-2025 07:00:38 UTC] Login attempt for: emem@yahoo.com
+[08-Nov-2025 07:00:38 UTC] Login query returned rows: 1
+[08-Nov-2025 07:00:38 UTC] === New Request ===
+[08-Nov-2025 07:00:38 UTC] Stored password hash length: 60
+[08-Nov-2025 07:00:38 UTC] Method: POST
+[08-Nov-2025 07:00:38 UTC] Action: login
+[08-Nov-2025 07:00:38 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[08-Nov-2025 07:00:38 UTC] Login attempt for: emem@yahoo.com
+[08-Nov-2025 07:00:38 UTC] Login query returned rows: 1
+[08-Nov-2025 07:00:38 UTC] Stored password hash length: 60
+[13-Nov-2025 03:17:21 UTC] === New Request ===
+[13-Nov-2025 03:17:21 UTC] === New Request ===
+[13-Nov-2025 03:17:21 UTC] Method: POST
+[13-Nov-2025 03:17:21 UTC] Method: POST
+[13-Nov-2025 03:17:21 UTC] Action: login
+[13-Nov-2025 03:17:21 UTC] Action: login
+[13-Nov-2025 03:17:21 UTC] POST data: Array
+(
+    [email] => mari@yahoo.com
+    [password] => 12345678
+)
+
+[13-Nov-2025 03:17:21 UTC] POST data: Array
+(
+    [email] => mari@yahoo.com
+    [password] => 12345678
+)
+
+[13-Nov-2025 03:17:21 UTC] Login attempt for: mari@yahoo.com
+[13-Nov-2025 03:17:21 UTC] Login attempt for: mari@yahoo.com
+[13-Nov-2025 03:17:21 UTC] Login query returned rows: 0
+[13-Nov-2025 03:17:21 UTC] Login query returned rows: 0
+[13-Nov-2025 03:17:21 UTC] No user found for: mari@yahoo.com
+[13-Nov-2025 03:17:21 UTC] No user found for: mari@yahoo.com
+[13-Nov-2025 03:17:28 UTC] === New Request ===
+[13-Nov-2025 03:17:28 UTC] Method: POST
+[13-Nov-2025 03:17:28 UTC] Action: login
+[13-Nov-2025 03:17:28 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 03:17:28 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 03:17:28 UTC] Login query returned rows: 1
+[13-Nov-2025 03:17:28 UTC] Stored password hash length: 60
+[13-Nov-2025 03:17:28 UTC] === New Request ===
+[13-Nov-2025 03:17:28 UTC] Method: POST
+[13-Nov-2025 03:17:28 UTC] Action: login
+[13-Nov-2025 03:17:28 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 03:17:28 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 03:17:28 UTC] Login query returned rows: 1
+[13-Nov-2025 03:17:28 UTC] Stored password hash length: 60
+[13-Nov-2025 04:20:48 UTC] === New Request ===
+[13-Nov-2025 04:20:48 UTC] === New Request ===
+[13-Nov-2025 04:20:48 UTC] Method: POST
+[13-Nov-2025 04:20:48 UTC] Method: POST
+[13-Nov-2025 04:20:48 UTC] Action: login
+[13-Nov-2025 04:20:48 UTC] Action: login
+[13-Nov-2025 04:20:48 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 04:20:48 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 04:20:48 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 04:20:48 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 04:20:48 UTC] Login query returned rows: 1
+[13-Nov-2025 04:20:48 UTC] Login query returned rows: 1
+[13-Nov-2025 04:20:48 UTC] Stored password hash length: 60
+[13-Nov-2025 04:20:48 UTC] Stored password hash length: 60
+[13-Nov-2025 04:21:00 UTC] === New Request ===
+[13-Nov-2025 04:21:00 UTC] Method: POST
+[13-Nov-2025 04:21:00 UTC] Action: login
+[13-Nov-2025 04:21:00 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 04:21:00 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 04:21:00 UTC] Login query returned rows: 1
+[13-Nov-2025 04:21:00 UTC] Stored password hash length: 60
+[13-Nov-2025 04:21:00 UTC] === New Request ===
+[13-Nov-2025 04:21:00 UTC] Method: POST
+[13-Nov-2025 04:21:00 UTC] Action: login
+[13-Nov-2025 04:21:00 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 04:21:00 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 04:21:00 UTC] Login query returned rows: 1
+[13-Nov-2025 04:21:00 UTC] Stored password hash length: 60
+[13-Nov-2025 04:22:14 UTC] === New Request ===
+[13-Nov-2025 04:22:14 UTC] Method: POST
+[13-Nov-2025 04:22:14 UTC] Action: login
+[13-Nov-2025 04:22:14 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 04:22:14 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 04:22:14 UTC] Login query returned rows: 1
+[13-Nov-2025 04:22:14 UTC] Stored password hash length: 60
+[13-Nov-2025 04:22:14 UTC] === New Request ===
+[13-Nov-2025 04:22:14 UTC] Method: POST
+[13-Nov-2025 04:22:14 UTC] Action: login
+[13-Nov-2025 04:22:14 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 04:22:14 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 04:22:14 UTC] Login query returned rows: 1
+[13-Nov-2025 04:22:14 UTC] Stored password hash length: 60
+[13-Nov-2025 04:51:43 UTC] === New Request ===
+[13-Nov-2025 04:51:43 UTC] === New Request ===
+[13-Nov-2025 04:51:43 UTC] Method: POST
+[13-Nov-2025 04:51:43 UTC] Method: POST
+[13-Nov-2025 04:51:43 UTC] Action: login
+[13-Nov-2025 04:51:43 UTC] Action: login
+[13-Nov-2025 04:51:43 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 04:51:43 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[13-Nov-2025 04:51:43 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 04:51:43 UTC] Login attempt for: emem@yahoo.com
+[13-Nov-2025 04:51:43 UTC] Login query returned rows: 1
+[13-Nov-2025 04:51:43 UTC] Login query returned rows: 1
+[13-Nov-2025 04:51:43 UTC] Stored password hash length: 60
+[13-Nov-2025 04:51:43 UTC] Stored password hash length: 60
+[16-Nov-2025 16:00:03 UTC] === New Request ===
+[16-Nov-2025 16:00:03 UTC] === New Request ===
+[16-Nov-2025 16:00:03 UTC] Method: POST
+[16-Nov-2025 16:00:03 UTC] Method: POST
+[16-Nov-2025 16:00:03 UTC] Action: login
+[16-Nov-2025 16:00:03 UTC] Action: login
+[16-Nov-2025 16:00:03 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[16-Nov-2025 16:00:03 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[16-Nov-2025 16:00:03 UTC] Login attempt for: emem@yahoo.com
+[16-Nov-2025 16:00:03 UTC] Login attempt for: emem@yahoo.com
+[16-Nov-2025 16:00:03 UTC] Login query returned rows: 1
+[16-Nov-2025 16:00:03 UTC] Login query returned rows: 1
+[16-Nov-2025 16:00:03 UTC] Stored password hash length: 60
+[16-Nov-2025 16:00:03 UTC] Stored password hash length: 60
+[17-Nov-2025 03:04:34 UTC] === New Request ===
+[17-Nov-2025 03:04:34 UTC] === New Request ===
+[17-Nov-2025 03:04:34 UTC] Method: POST
+[17-Nov-2025 03:04:34 UTC] Method: POST
+[17-Nov-2025 03:04:34 UTC] Action: login
+[17-Nov-2025 03:04:34 UTC] Action: login
+[17-Nov-2025 03:04:34 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[17-Nov-2025 03:04:34 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[17-Nov-2025 03:04:34 UTC] Login attempt for: emem@yahoo.com
+[17-Nov-2025 03:04:34 UTC] Login attempt for: emem@yahoo.com
+[17-Nov-2025 03:04:34 UTC] Login query returned rows: 1
+[17-Nov-2025 03:04:34 UTC] Login query returned rows: 1
+[17-Nov-2025 03:04:34 UTC] Stored password hash length: 60
+[17-Nov-2025 03:04:34 UTC] Stored password hash length: 60
+[17-Nov-2025 03:41:53 UTC] === New Request ===
+[17-Nov-2025 03:41:53 UTC] === New Request ===
+[17-Nov-2025 03:41:53 UTC] Method: POST
+[17-Nov-2025 03:41:53 UTC] Method: POST
+[17-Nov-2025 03:41:53 UTC] Action: login
+[17-Nov-2025 03:41:53 UTC] Action: login
+[17-Nov-2025 03:41:53 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[17-Nov-2025 03:41:53 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[17-Nov-2025 03:41:53 UTC] Login attempt for: emem@yahoo.com
+[17-Nov-2025 03:41:53 UTC] Login attempt for: emem@yahoo.com
+[17-Nov-2025 03:41:53 UTC] Login query returned rows: 1
+[17-Nov-2025 03:41:53 UTC] Login query returned rows: 1
+[17-Nov-2025 03:41:53 UTC] Stored password hash length: 60
+[17-Nov-2025 03:41:53 UTC] Stored password hash length: 60
+[18-Nov-2025 13:51:40 UTC] === New Request ===
+[18-Nov-2025 13:51:40 UTC] === New Request ===
+[18-Nov-2025 13:51:40 UTC] Method: POST
+[18-Nov-2025 13:51:40 UTC] Method: POST
+[18-Nov-2025 13:51:40 UTC] Action: login
+[18-Nov-2025 13:51:40 UTC] Action: login
+[18-Nov-2025 13:51:40 UTC] POST data: Array
+(
+    [email] => mari@yahoo.com
+    [password] => 12345678
+)
+
+[18-Nov-2025 13:51:40 UTC] POST data: Array
+(
+    [email] => mari@yahoo.com
+    [password] => 12345678
+)
+
+[18-Nov-2025 13:51:40 UTC] Login attempt for: mari@yahoo.com
+[18-Nov-2025 13:51:40 UTC] Login attempt for: mari@yahoo.com
+[18-Nov-2025 13:51:40 UTC] Login query returned rows: 0
+[18-Nov-2025 13:51:40 UTC] Login query returned rows: 0
+[18-Nov-2025 13:51:40 UTC] No user found for: mari@yahoo.com
+[18-Nov-2025 13:51:40 UTC] No user found for: mari@yahoo.com
+[18-Nov-2025 13:51:46 UTC] === New Request ===
+[18-Nov-2025 13:51:46 UTC] === New Request ===
+[18-Nov-2025 13:51:46 UTC] Method: POST
+[18-Nov-2025 13:51:46 UTC] Method: POST
+[18-Nov-2025 13:51:46 UTC] Action: login
+[18-Nov-2025 13:51:46 UTC] Action: login
+[18-Nov-2025 13:51:46 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[18-Nov-2025 13:51:46 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[18-Nov-2025 13:51:46 UTC] Login attempt for: emem@yahoo.com
+[18-Nov-2025 13:51:46 UTC] Login attempt for: emem@yahoo.com
+[18-Nov-2025 13:51:46 UTC] Login query returned rows: 1
+[18-Nov-2025 13:51:46 UTC] Login query returned rows: 1
+[18-Nov-2025 13:51:46 UTC] Stored password hash length: 60
+[18-Nov-2025 13:51:46 UTC] Stored password hash length: 60
+[18-Nov-2025 15:28:33 UTC] === New Request ===
+[18-Nov-2025 15:28:33 UTC] === New Request ===
+[18-Nov-2025 15:28:33 UTC] Method: POST
+[18-Nov-2025 15:28:33 UTC] Method: POST
+[18-Nov-2025 15:28:33 UTC] Action: login
+[18-Nov-2025 15:28:33 UTC] Action: login
+[18-Nov-2025 15:28:33 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[18-Nov-2025 15:28:33 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[18-Nov-2025 15:28:33 UTC] Login attempt for: emem@yahoo.com
+[18-Nov-2025 15:28:33 UTC] Login attempt for: emem@yahoo.com
+[18-Nov-2025 15:28:33 UTC] Login query returned rows: 1
+[18-Nov-2025 15:28:33 UTC] Login query returned rows: 1
+[18-Nov-2025 15:28:33 UTC] Stored password hash length: 60
+[18-Nov-2025 15:28:33 UTC] Stored password hash length: 60
+[18-Nov-2025 15:32:15 UTC] === New Request ===
+[18-Nov-2025 15:32:15 UTC] Method: POST
+[18-Nov-2025 15:32:15 UTC] Action: login
+[18-Nov-2025 15:32:15 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[18-Nov-2025 15:32:15 UTC] Login attempt for: emem@yahoo.com
+[18-Nov-2025 15:32:15 UTC] Login query returned rows: 1
+[18-Nov-2025 15:32:15 UTC] === New Request ===
+[18-Nov-2025 15:32:15 UTC] Stored password hash length: 60
+[18-Nov-2025 15:32:15 UTC] Method: POST
+[18-Nov-2025 15:32:15 UTC] Action: login
+[18-Nov-2025 15:32:15 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[18-Nov-2025 15:32:15 UTC] Login attempt for: emem@yahoo.com
+[18-Nov-2025 15:32:15 UTC] Login query returned rows: 1
+[18-Nov-2025 15:32:15 UTC] Stored password hash length: 60
+[22-Nov-2025 08:49:41 UTC] === New Request ===
+[22-Nov-2025 08:49:41 UTC] === New Request ===
+[22-Nov-2025 08:49:41 UTC] Method: POST
+[22-Nov-2025 08:49:41 UTC] Method: POST
+[22-Nov-2025 08:49:41 UTC] Action: login
+[22-Nov-2025 08:49:41 UTC] Action: login
+[22-Nov-2025 08:49:41 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 08:49:41 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 08:49:41 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 08:49:41 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 08:49:41 UTC] Login query returned rows: 1
+[22-Nov-2025 08:49:41 UTC] Login query returned rows: 1
+[22-Nov-2025 08:49:41 UTC] Stored password hash length: 60
+[22-Nov-2025 08:49:41 UTC] Stored password hash length: 60
+[22-Nov-2025 08:53:39 UTC] === New Request ===
+[22-Nov-2025 08:53:39 UTC] === New Request ===
+[22-Nov-2025 08:53:39 UTC] Method: POST
+[22-Nov-2025 08:53:39 UTC] Method: POST
+[22-Nov-2025 08:53:39 UTC] Action: login
+[22-Nov-2025 08:53:39 UTC] Action: login
+[22-Nov-2025 08:53:39 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 08:53:39 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 08:53:39 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 08:53:39 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 08:53:39 UTC] Login query returned rows: 1
+[22-Nov-2025 08:53:39 UTC] Login query returned rows: 1
+[22-Nov-2025 08:53:39 UTC] Stored password hash length: 60
+[22-Nov-2025 08:53:39 UTC] Stored password hash length: 60
+[22-Nov-2025 09:19:55 UTC] === New Request ===
+[22-Nov-2025 09:19:55 UTC] === New Request ===
+[22-Nov-2025 09:19:55 UTC] Method: POST
+[22-Nov-2025 09:19:55 UTC] Action: login
+[22-Nov-2025 09:19:55 UTC] Method: POST
+[22-Nov-2025 09:19:55 UTC] Action: login
+[22-Nov-2025 09:19:55 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 09:19:55 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 09:19:55 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 09:19:55 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 09:19:55 UTC] Login query returned rows: 1
+[22-Nov-2025 09:19:55 UTC] Login query returned rows: 1
+[22-Nov-2025 09:19:55 UTC] Stored password hash length: 60
+[22-Nov-2025 09:19:55 UTC] Stored password hash length: 60
+[22-Nov-2025 09:25:24 UTC] === New Request ===
+[22-Nov-2025 09:25:24 UTC] Method: POST
+[22-Nov-2025 09:25:24 UTC] Action: login
+[22-Nov-2025 09:25:24 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 09:25:24 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 09:25:24 UTC] Login query returned rows: 1
+[22-Nov-2025 09:25:24 UTC] Stored password hash length: 60
+[22-Nov-2025 09:25:24 UTC] === New Request ===
+[22-Nov-2025 09:25:24 UTC] Method: POST
+[22-Nov-2025 09:25:24 UTC] Action: login
+[22-Nov-2025 09:25:24 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 09:25:24 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 09:25:24 UTC] Login query returned rows: 1
+[22-Nov-2025 09:25:24 UTC] Stored password hash length: 60
+[22-Nov-2025 09:26:33 UTC] === New Request ===
+[22-Nov-2025 09:26:33 UTC] === New Request ===
+[22-Nov-2025 09:26:33 UTC] Method: POST
+[22-Nov-2025 09:26:33 UTC] Method: POST
+[22-Nov-2025 09:26:33 UTC] Action: login
+[22-Nov-2025 09:26:33 UTC] Action: login
+[22-Nov-2025 09:26:33 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 09:26:33 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 09:26:33 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 09:26:33 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 09:26:33 UTC] Login query returned rows: 1
+[22-Nov-2025 09:26:33 UTC] Login query returned rows: 1
+[22-Nov-2025 09:26:33 UTC] Stored password hash length: 60
+[22-Nov-2025 09:26:33 UTC] Stored password hash length: 60
+[22-Nov-2025 09:58:53 UTC] === New Request ===
+[22-Nov-2025 09:58:53 UTC] === New Request ===
+[22-Nov-2025 09:58:53 UTC] Method: POST
+[22-Nov-2025 09:58:53 UTC] Method: POST
+[22-Nov-2025 09:58:53 UTC] Action: login
+[22-Nov-2025 09:58:53 UTC] Action: login
+[22-Nov-2025 09:58:53 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 09:58:53 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 09:58:53 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 09:58:53 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 09:58:53 UTC] Login query returned rows: 1
+[22-Nov-2025 09:58:53 UTC] Login query returned rows: 1
+[22-Nov-2025 09:58:53 UTC] Stored password hash length: 60
+[22-Nov-2025 09:58:53 UTC] Stored password hash length: 60
+[22-Nov-2025 10:07:18 UTC] === New Request ===
+[22-Nov-2025 10:07:18 UTC] === New Request ===
+[22-Nov-2025 10:07:18 UTC] Method: POST
+[22-Nov-2025 10:07:18 UTC] Method: POST
+[22-Nov-2025 10:07:18 UTC] Action: login
+[22-Nov-2025 10:07:18 UTC] Action: login
+[22-Nov-2025 10:07:18 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 10:07:18 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 10:07:18 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 10:07:18 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 10:07:18 UTC] Login query returned rows: 1
+[22-Nov-2025 10:07:18 UTC] Login query returned rows: 1
+[22-Nov-2025 10:07:18 UTC] Stored password hash length: 60
+[22-Nov-2025 10:07:18 UTC] Stored password hash length: 60
+[22-Nov-2025 10:07:19 UTC] === New Request ===
+[22-Nov-2025 10:07:19 UTC] === New Request ===
+[22-Nov-2025 10:07:19 UTC] Method: POST
+[22-Nov-2025 10:07:19 UTC] Method: POST
+[22-Nov-2025 10:07:19 UTC] Action: login
+[22-Nov-2025 10:07:19 UTC] Action: login
+[22-Nov-2025 10:07:19 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 10:07:19 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 10:07:19 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 10:07:19 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 10:07:19 UTC] Login query returned rows: 1
+[22-Nov-2025 10:07:19 UTC] Login query returned rows: 1
+[22-Nov-2025 10:07:19 UTC] Stored password hash length: 60
+[22-Nov-2025 10:07:19 UTC] Stored password hash length: 60
+[22-Nov-2025 10:13:12 UTC] === New Request ===
+[22-Nov-2025 10:13:12 UTC] Method: POST
+[22-Nov-2025 10:13:12 UTC] Action: login
+[22-Nov-2025 10:13:12 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 10:13:12 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 10:13:12 UTC] === New Request ===
+[22-Nov-2025 10:13:12 UTC] Login query returned rows: 1
+[22-Nov-2025 10:13:12 UTC] Method: POST
+[22-Nov-2025 10:13:12 UTC] Stored password hash length: 60
+[22-Nov-2025 10:13:12 UTC] Action: login
+[22-Nov-2025 10:13:12 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 10:13:12 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 10:13:12 UTC] Login query returned rows: 1
+[22-Nov-2025 10:13:12 UTC] Stored password hash length: 60
+[22-Nov-2025 10:13:29 UTC] === New Request ===
+[22-Nov-2025 10:13:29 UTC] Method: POST
+[22-Nov-2025 10:13:29 UTC] Action: login
+[22-Nov-2025 10:13:29 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 10:13:29 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 10:13:29 UTC] === New Request ===
+[22-Nov-2025 10:13:29 UTC] Method: POST
+[22-Nov-2025 10:13:29 UTC] Login query returned rows: 1
+[22-Nov-2025 10:13:29 UTC] Action: login
+[22-Nov-2025 10:13:29 UTC] Stored password hash length: 60
+[22-Nov-2025 10:13:29 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 10:13:29 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 10:13:29 UTC] Login query returned rows: 1
+[22-Nov-2025 10:13:29 UTC] Stored password hash length: 60
+[22-Nov-2025 14:08:57 UTC] === New Request ===
+[22-Nov-2025 14:08:57 UTC] === New Request ===
+[22-Nov-2025 14:08:57 UTC] Method: POST
+[22-Nov-2025 14:08:57 UTC] Method: POST
+[22-Nov-2025 14:08:57 UTC] Action: login
+[22-Nov-2025 14:08:57 UTC] Action: login
+[22-Nov-2025 14:08:57 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 14:08:57 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[22-Nov-2025 14:08:57 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 14:08:57 UTC] Login attempt for: emem@yahoo.com
+[22-Nov-2025 14:08:57 UTC] Login query returned rows: 1
+[22-Nov-2025 14:08:57 UTC] Login query returned rows: 1
+[22-Nov-2025 14:08:57 UTC] Stored password hash length: 60
+[22-Nov-2025 14:08:57 UTC] Stored password hash length: 60
+[23-Nov-2025 05:22:06 UTC] === New Request ===
+[23-Nov-2025 05:22:06 UTC] === New Request ===
+[23-Nov-2025 05:22:06 UTC] Method: POST
+[23-Nov-2025 05:22:06 UTC] Method: POST
+[23-Nov-2025 05:22:06 UTC] Action: login
+[23-Nov-2025 05:22:06 UTC] Action: login
+[23-Nov-2025 05:22:06 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[23-Nov-2025 05:22:06 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[23-Nov-2025 05:22:06 UTC] Login attempt for: emem@yahoo.com
+[23-Nov-2025 05:22:06 UTC] Login attempt for: emem@yahoo.com
+[23-Nov-2025 05:22:06 UTC] Login query returned rows: 1
+[23-Nov-2025 05:22:06 UTC] Login query returned rows: 1
+[23-Nov-2025 05:22:06 UTC] Stored password hash length: 60
+[23-Nov-2025 05:22:06 UTC] Stored password hash length: 60
+[23-Nov-2025 05:22:07 UTC] === New Request ===
+[23-Nov-2025 05:22:07 UTC] Method: POST
+[23-Nov-2025 05:22:07 UTC] Action: login
+[23-Nov-2025 05:22:07 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[23-Nov-2025 05:22:07 UTC] Login attempt for: emem@yahoo.com
+[23-Nov-2025 05:22:07 UTC] Login query returned rows: 1
+[23-Nov-2025 05:22:07 UTC] Stored password hash length: 60
+[23-Nov-2025 05:22:07 UTC] === New Request ===
+[23-Nov-2025 05:22:07 UTC] Method: POST
+[23-Nov-2025 05:22:07 UTC] Action: login
+[23-Nov-2025 05:22:07 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[23-Nov-2025 05:22:07 UTC] Login attempt for: emem@yahoo.com
+[23-Nov-2025 05:22:07 UTC] Login query returned rows: 1
+[23-Nov-2025 05:22:07 UTC] Stored password hash length: 60
+[23-Nov-2025 06:13:19 UTC] === New Request ===
+[23-Nov-2025 06:13:19 UTC] Method: POST
+[23-Nov-2025 06:13:19 UTC] Action: place_order
+[23-Nov-2025 06:13:19 UTC] POST data: Array
+(
+    [customer_name] => sdd
+    [contact] => nms
+    [address] => {"municipality":"mnmd","province":"mmnds","streetAddress":"mdn","zipCode":"mnd"}
+    [items] => [{"id":1763877808412,"title":"Room 2","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room2.jpeg"},{"id":1763877809106,"title":"Room 2","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room2.jpeg"}]
+    [total] => ₱2,000
+)
+
+[23-Nov-2025 06:13:22 UTC] === New Request ===
+[23-Nov-2025 06:13:22 UTC] Method: GET
+[23-Nov-2025 06:13:22 UTC] Action: get_orders
+[23-Nov-2025 06:13:22 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 06:17:26 UTC] === New Request ===
+[23-Nov-2025 06:17:26 UTC] Method: POST
+[23-Nov-2025 06:17:26 UTC] Action: place_order
+[23-Nov-2025 06:17:26 UTC] POST data: Array
+(
+    [customer_name] => ,wew,em
+    [contact] => ,m,md
+    [address] => {"municipality":",msd,mm","province":",msd,md","streetAddress":",dms,m","zipCode":",ddms,"}
+    [items] => [{"id":1763878633916,"title":"Room 2","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room2.jpeg"}]
+    [total] => ₱1,000
+)
+
+[23-Nov-2025 06:17:28 UTC] === New Request ===
+[23-Nov-2025 06:17:28 UTC] Method: GET
+[23-Nov-2025 06:17:28 UTC] Action: get_orders
+[23-Nov-2025 06:17:28 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 06:18:26 UTC] === New Request ===
+[23-Nov-2025 06:18:26 UTC] Method: GET
+[23-Nov-2025 06:18:26 UTC] Action: get_orders
+[23-Nov-2025 06:18:26 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 09:47:48 UTC] === New Request ===
+[23-Nov-2025 09:47:48 UTC] === New Request ===
+[23-Nov-2025 09:47:48 UTC] Method: POST
+[23-Nov-2025 09:47:48 UTC] Method: POST
+[23-Nov-2025 09:47:48 UTC] Action: login
+[23-Nov-2025 09:47:48 UTC] Action: login
+[23-Nov-2025 09:47:48 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[23-Nov-2025 09:47:48 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[23-Nov-2025 09:47:48 UTC] Login attempt for: emem@yahoo.com
+[23-Nov-2025 09:47:48 UTC] Login attempt for: emem@yahoo.com
+[23-Nov-2025 09:47:48 UTC] Login query returned rows: 1
+[23-Nov-2025 09:47:48 UTC] Login query returned rows: 1
+[23-Nov-2025 09:47:48 UTC] Stored password hash length: 60
+[23-Nov-2025 09:47:48 UTC] Stored password hash length: 60
+[23-Nov-2025 09:47:49 UTC] === New Request ===
+[23-Nov-2025 09:47:49 UTC] Method: POST
+[23-Nov-2025 09:47:49 UTC] Action: login
+[23-Nov-2025 09:47:49 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[23-Nov-2025 09:47:49 UTC] Login attempt for: emem@yahoo.com
+[23-Nov-2025 09:47:49 UTC] === New Request ===
+[23-Nov-2025 09:47:49 UTC] Method: POST
+[23-Nov-2025 09:47:49 UTC] Action: login
+[23-Nov-2025 09:47:49 UTC] Login query returned rows: 1
+[23-Nov-2025 09:47:49 UTC] POST data: Array
+(
+    [email] => emem@yahoo.com
+    [password] => 12345678eM@
+)
+
+[23-Nov-2025 09:47:49 UTC] Stored password hash length: 60
+[23-Nov-2025 09:47:49 UTC] Login attempt for: emem@yahoo.com
+[23-Nov-2025 09:47:49 UTC] Login query returned rows: 1
+[23-Nov-2025 09:47:49 UTC] Stored password hash length: 60
+[23-Nov-2025 10:24:31 UTC] === New Request ===
+[23-Nov-2025 10:24:31 UTC] === New Request ===
+[23-Nov-2025 10:24:31 UTC] Method: POST
+[23-Nov-2025 10:24:31 UTC] Method: POST
+[23-Nov-2025 10:24:31 UTC] Action: place_order
+[23-Nov-2025 10:24:31 UTC] Action: place_order
+[23-Nov-2025 10:24:31 UTC] POST data: Array
+(
+    [customer_name] => marilo
+    [contact] => 092888377
+    [address] => oweie, 203s, ew, oiew
+    [items] => [{"id":1763893456730,"title":"Room 2","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room2.jpeg"}]
+    [total] => 1000
+)
+
+[23-Nov-2025 10:24:31 UTC] POST data: Array
+(
+    [customer_name] => marilo
+    [contact] => 092888377
+    [address] => oweie, 203s, ew, oiew
+    [items] => [{"id":1763893456730,"title":"Room 2","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room2.jpeg"}]
+    [total] => 1000
+)
+
+[23-Nov-2025 10:24:31 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:24:31 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:24:31 UTC] === New Request ===
+[23-Nov-2025 10:24:31 UTC] Method: GET
+[23-Nov-2025 10:24:31 UTC] Action: get_orders
+[23-Nov-2025 10:24:31 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:24:31 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:24:36 UTC] === New Request ===
+[23-Nov-2025 10:24:36 UTC] Method: GET
+[23-Nov-2025 10:24:36 UTC] Action: get_orders
+[23-Nov-2025 10:24:36 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:24:36 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:24:36 UTC] === New Request ===
+[23-Nov-2025 10:24:36 UTC] Method: GET
+[23-Nov-2025 10:24:36 UTC] Action: get_orders
+[23-Nov-2025 10:24:36 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:24:36 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:24:37 UTC] === New Request ===
+[23-Nov-2025 10:24:37 UTC] Method: GET
+[23-Nov-2025 10:24:37 UTC] Action: get_orders
+[23-Nov-2025 10:24:37 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:24:37 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:24:37 UTC] === New Request ===
+[23-Nov-2025 10:24:37 UTC] Method: GET
+[23-Nov-2025 10:24:37 UTC] Action: get_orders
+[23-Nov-2025 10:24:37 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:24:37 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:24:47 UTC] === New Request ===
+[23-Nov-2025 10:24:47 UTC] Method: POST
+[23-Nov-2025 10:24:47 UTC] Action: place_order
+[23-Nov-2025 10:24:47 UTC] POST data: Array
+(
+    [customer_name] => mari
+    [contact] => werk
+    [address] => orieo, eoir, orieori, oieor
+    [items] => []
+    [total] => 0
+)
+
+[23-Nov-2025 10:24:47 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:24:47 UTC] === New Request ===
+[23-Nov-2025 10:24:47 UTC] Method: GET
+[23-Nov-2025 10:24:47 UTC] Action: get_orders
+[23-Nov-2025 10:24:47 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:24:47 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:26:09 UTC] === New Request ===
+[23-Nov-2025 10:26:09 UTC] Method: GET
+[23-Nov-2025 10:26:09 UTC] Action: get_orders
+[23-Nov-2025 10:26:09 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:26:09 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:26:53 UTC] === New Request ===
+[23-Nov-2025 10:26:53 UTC] Method: POST
+[23-Nov-2025 10:26:53 UTC] Action: place_order
+[23-Nov-2025 10:26:53 UTC] POST data: Array
+(
+    [customer_name] => Marie Lou B.
+    [contact] => 091273849
+    [address] => Lower Bilawan Dash II, mati, Davao Oriental, 8200
+    [items] => [{"id":1763893575956,"title":"Room 1","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/download.jpeg"},{"id":1763893577067,"title":"Room 3","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room3.png"}]
+    [total] => 2000
+)
+
+[23-Nov-2025 10:26:53 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:26:53 UTC] === New Request ===
+[23-Nov-2025 10:26:53 UTC] Method: GET
+[23-Nov-2025 10:26:53 UTC] Action: get_orders
+[23-Nov-2025 10:26:53 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:26:53 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:34:19 UTC] === New Request ===
+[23-Nov-2025 10:34:19 UTC] Method: POST
+[23-Nov-2025 10:34:19 UTC] Action: place_order
+[23-Nov-2025 10:34:19 UTC] POST data: Array
+(
+    [customer_name] => Marisol Nugas
+    [contact] => 0918377
+    [address] => Bilawan, Mati, Davao Oriental, 8200
+    [items] => [{"id":1763894021436,"title":"Room 1","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/download.jpeg"}]
+    [total] => 500
+)
+
+[23-Nov-2025 10:34:20 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:34:20 UTC] === New Request ===
+[23-Nov-2025 10:34:20 UTC] Method: GET
+[23-Nov-2025 10:34:20 UTC] Action: get_orders
+[23-Nov-2025 10:34:20 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:34:20 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:38:15 UTC] === New Request ===
+[23-Nov-2025 10:38:15 UTC] Method: POST
+[23-Nov-2025 10:38:15 UTC] Action: place_order
+[23-Nov-2025 10:38:15 UTC] POST data: Array
+(
+    [customer_name] => Mari Nugas
+    [contact] => 0918377
+    [address] => Bilawan, Mati, Davao Oriental, 8200
+    [items] => []
+    [total] => 0
+)
+
+[23-Nov-2025 10:38:15 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:38:15 UTC] place_order called. customer_name=Mari Nugas contact=0918377 total=0
+[23-Nov-2025 10:38:15 UTC] SESSION at place_order: Array
+(
+)
+
+[23-Nov-2025 10:38:15 UTC] Order inserted id=6 user_id=NULL
+[23-Nov-2025 10:38:16 UTC] === New Request ===
+[23-Nov-2025 10:38:16 UTC] Method: GET
+[23-Nov-2025 10:38:16 UTC] Action: get_orders
+[23-Nov-2025 10:38:16 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:38:16 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:38:19 UTC] === New Request ===
+[23-Nov-2025 10:38:19 UTC] Method: GET
+[23-Nov-2025 10:38:19 UTC] Action: get_orders
+[23-Nov-2025 10:38:19 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:38:19 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:38:21 UTC] === New Request ===
+[23-Nov-2025 10:38:21 UTC] Method: GET
+[23-Nov-2025 10:38:21 UTC] Action: get_orders
+[23-Nov-2025 10:38:21 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:38:21 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:38:57 UTC] === New Request ===
+[23-Nov-2025 10:38:57 UTC] Method: POST
+[23-Nov-2025 10:38:57 UTC] Action: place_order
+[23-Nov-2025 10:38:57 UTC] POST data: Array
+(
+    [customer_name] => libat
+    [contact] => 0910028847
+    [address] => madang, mati, davao or, 8200
+    [items] => [{"id":1763894308884,"title":"Room 2","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room2.jpeg"},{"id":1763894309111,"title":"Room 2","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room2.jpeg"},{"id":1763894310891,"title":"Room 4","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room4.jpeg"},{"id":1763894311118,"title":"Room 4","price":"₱ 1,000","location":"Martinez, Philippines","image":"picture/room4.jpeg"}]
+    [total] => 2000
+)
+
+[23-Nov-2025 10:38:57 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1
+[23-Nov-2025 10:38:57 UTC] place_order called. customer_name=libat contact=0910028847 total=2000
+[23-Nov-2025 10:38:57 UTC] SESSION at place_order: Array
+(
+)
+
+[23-Nov-2025 10:38:57 UTC] Order inserted id=7 user_id=NULL
+[23-Nov-2025 10:38:58 UTC] === New Request ===
+[23-Nov-2025 10:38:58 UTC] Method: GET
+[23-Nov-2025 10:38:58 UTC] Action: get_orders
+[23-Nov-2025 10:38:58 UTC] POST data: Array
+(
+)
+
+[23-Nov-2025 10:38:58 UTC] Could not auto-add users.address: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS address TEXT DEFAULT ''' at line 1

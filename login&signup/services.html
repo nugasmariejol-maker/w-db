@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOLS Boarding House</title>
+  <link rel="stylesheet" href="services.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="picture/logo.png" alt="SOLS Logo">
+    </div>
+
+    <nav class="navbar">
+      <a href="user.html" id="nav-home">HOME</a>
+      <a href="services.html" id="nav-services">SERVICES</a>
+      <a href="#">ABOUT US</a>
+      <a href="#">CONTACT US</a>
+    </nav>
+
+<div class="profile-dropdown-container">
+    <button class="profile-icon" id="profileIconToggle">
+        <span class="emoji-icon">👤</span> 
+        <span class="dropdown-indicator">▾</span>
+    </button>
+
+    <div class="dropdown-menu" id="logoutDropdown">
+       <a href="profile.html" class="dropdown-item settings-btn">PROFILE INFORMATION</a>
+         <a href="index.html" class="dropdown-item logout-btn">LOGOUT</a>
+    </div>
+</div>
+
+
+  </header>
+
+  <main>
+<div class="services-topbar">
+    <button class="hamburger" aria-label="menu" id="hamburgerToggle">☰</button>
+
+    <h1 class="title"><span>SERVICES</span> <span class="muted">OFFERED</span></h1>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search">
+<div class="cart-icon" id="header-cart">🛒<span id="cart-count" class="cart-count">0</span></div>
+
+  </div>
+</div>
+
+<div class="services-grid-detail">
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 1</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 2 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/download.jpeg" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 2</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 2 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room2.jpeg" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 3</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 2 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room3.png" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 4</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 2 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room4.jpeg" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 5</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 2 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room2.jpeg" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+
+    <div class="room-detail-card">
+        <div class="room-text-content">
+            <div class="room-title">Room 6</div>
+            
+            <div class="monthly-price">
+                <span class="price-icon">₱</span> 1,000 MONTHLY
+            </div>
+            
+      <div class="description-section">
+        <span class="desc-label">Description:</span>
+        <p>This is included when you Book the Room 2 Its 80 square meters and quiet environment. Bathrooms and Rooms are maintained with <span class="highlight">proper waste management</span> ensuring every guests/students practice responsibility.</p>
+      </div>
+            
+            <button class="add-room-btn">Add Room <span class="cart-icon">🛒</span></button>
+        </div>
+        
+        <div class="room-image-detail">
+            <img src="picture/room3.png" alt="Room 2 Isometric View"> 
+        </div>
+    </div>
+</div>
+
+<div class="cart-panel" id="cart-panel" aria-hidden="true">
+    <div class="cart-content">
+        <button class="cart-close" id="cart-close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+
+
+        <h2 class="cart-header">SHOPPING CART</h2>
+        <div class="cart-items-container" id="cart-items-container">
+            </div>
+
+        <h3 class="cart-section-title">DISCOUNT</h3>
+        <div class="discount-card">
+            <div class="discount-percent">50%</div>
+            <div class="discount-details">
+                Minimum spend of
+                <span class="discount-min-spend">₱200</span>
+
+            </div>
+            <button class="discount-use-btn" id="use-discount-btn">USE</button>
+        </div>
+
+
+        <div class="total-payment-section">
+            <span class="total-label">TOTAL PAYMENT</span>
+            <span class="total-amount" id="cart-total">₱0</span>
+
+        </div>
+        <button class="checkout-btn" id="checkout-btn">CHECK OUT</button>
+
+    </div>
+</div>
+
+    <div class="sidebar-menu" id="sidebar" aria-hidden="true">
+        <div class="sidebar-content">
+            <button class="menu-back-btn" id="sidebarBackBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+            </button>
+            
+            <a href="orders.html" class="menu-btn order-btn">
+                ORDERS <span class="arrow-icon"> > </span>
+            </a>
+            <a href="profile.html" class="menu-btn profile-btn">
+                PROFILE <span class="arrow-icon"> > </span>
+            </a>
+                <div class="logout-wrapper"> 
+                  <a href="index.html" class="menu-btn logout-btn-full">
+                      LOGOUT
+                  </a>
+                </div>
+        </div>
+  </main>
+
+
+  <footer class="footer">
+    <div>
+      <h3>@<span>SOLS</span> Boarding House</h3>
+     
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <p>Home</p>
+      <p>Services</p>
+      <p>About Us</p>
+      <p>Contact Us</p>
+    </div>
+
+    <div>
+      <h4>Extra Links</h4>
+      <p>Help Center</p>
+      <p>Privacy Policy</p>
+      <p>Terms & Conditions</p>
+      <p>Customer Support</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Get current page filename
+      const currentPage = window.location.pathname.split('/').pop() || 'user.html';
+      
+      // Remove active class from all nav links
+      document.querySelectorAll('.navbar a').forEach(link => {
+        link.classList.remove('active');
+      });
+      
+      // Add active class to current page's nav link
+      if (currentPage === 'user.html' || currentPage === '') {
+        document.getElementById('nav-home')?.classList.add('active');
+      } else if (currentPage === 'services.html') {
+        document.getElementById('nav-services')?.classList.add('active');
+      }
+    });
+  </script>
+
+  <script>
+
+    (function(){
+
+        const STORAGE_KEY = 'sb_cart';
+        // Cart state variables
+        let isDiscountApplied = false; 
+        const DISCOUNT_PERCENT = 0.50; // 50% discount
+        const MIN_SPEND = 200; // ₱200 minimum spend
+
+
+        const ROOM_IMAGES = {
+
+            // **I-usab ni base sa inyong actual image paths**
+
+            'Room 1': 'picture/download.jpeg',
+            'Room 2': 'picture/room2.jpeg',
+            'Room 3': 'picture/room3.png', 
+            'Room 4': 'picture/room4.jpeg',
+            'Room 5': 'picture/room2.jpeg',
+            'Room 6': 'picture/room3.png',
+            'Room 7': 'picture/room2.jpeg', 
+
+            // Add other room mappings...
+
+        };
+
+
+        function getCart(){
+            try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; } catch(e){ return []; }
+        }
+
+        function saveCart(cart){ localStorage.setItem(STORAGE_KEY, JSON.stringify(cart)); }
+        function updateBadge(){
+            const countEl = document.getElementById('cart-count');
+            const cart = getCart();
+            if(countEl) countEl.textContent = cart.length;
+
+        }
+
+        // --- NEW/UPDATED FUNCTION: Calculate Total (Functional) ---
+        function calculateTotal(cart) {
+            let subtotal = 0;
+            const priceRegex = /₱\s*([\d,]+)/;
+
+            cart.forEach(item => {
+                const match = item.price.match(priceRegex);
+                if (match) {
+                    // Remove comma for parsing
+                    const rawPrice = match[1].replace(/,/g, ''); 
+                    subtotal += parseInt(rawPrice, 10);
+                }
+
+            });
+
+            let total = subtotal;
+
+            // Apply discount if conditions are met and discount is active
+            const discountBtn = document.getElementById('use-discount-btn');
+            if (isDiscountApplied) {
+                if (subtotal >= MIN_SPEND) {
+                    total = subtotal * (1 - DISCOUNT_PERCENT);
+                } else {
+                    // Discount is applied but minimum spend is no longer met
+                    isDiscountApplied = false; // Disable discount
+                    if (discountBtn) discountBtn.textContent = 'USE'
+                }
+
+            }
+
+            // Update discount button state
+
+            if (discountBtn) {
+                if (subtotal >= MIN_SPEND) {
+                    discountBtn.disabled = false;
+                } else {
+                    // Disable if min spend is not met
+                    discountBtn.disabled = true;
+                    if (isDiscountApplied) {
+                        isDiscountApplied = false; // Ensure discount is visually and logically off
+                        discountBtn.textContent = 'USE';
+                    }
+
+                }
+
+                
+
+                // Set button text based on current state
+                discountBtn.textContent = isDiscountApplied ? 'APPLIED' : 'USE';
+                discountBtn.classList.toggle('applied', isDiscountApplied);
+            }
+
+            
+
+            // Format back to currency string
+            return '₱' + Math.round(total).toLocaleString('en-US'); 
+
+        }
+
+
+// --- UPDATED FUNCTION: Render Cart (Removes hardcoded items, uses real cart) ---
+        function renderCart(){
+            const container = document.getElementById('cart-items-container');
+            const totalEl = document.getElementById('cart-total');
+            const cart = getCart();
+            if(!container) return;
+            container.innerHTML = ''; 
+
+            if(cart.length === 0){
+                const p = document.createElement('p'); 
+                p.className='cart-empty-message'; 
+                p.textContent = 'Your cart is empty.'; 
+                container.appendChild(p);
+                if(totalEl) totalEl.textContent = '₱0'; 
+            } else {
+              cart.forEach((item, idx) => {
+                    const roomName = item.title;
+                    const imagePath = item.image || ROOM_IMAGES[roomName] || 'picture/default.png';
+                    const card = document.createElement('div'); 
+                    card.className = 'cart-room-card';
+                    card.setAttribute('data-room-id', item.id);
+                    const priceMatch = item.price.match(/₱\s*([\d,]+)/);
+                    const displayPrice = priceMatch ? priceMatch[1] : '???';
+
+                  
+                    // FIX: Added the missing closing backtick (`) at the end of the string.
+                    card.innerHTML = `
+                        <div class="cart-room-details">
+                            <span class="cart-room-title">${roomName}</span>
+                            <div class="cart-room-price">
+                              <span class="price-symbol">₱</span>${displayPrice}<span class="price-monthly">Monthly</span>
+                            </div>
+
+                        </div>
+                        <button class="delete-item-btn" data-room-index="${idx}">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash-2"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>
+                        </button>
+                    `; // <<< THE FIX IS HERE!
+
+                    container.appendChild(card);
+                });
+
+                // Attach delete event listeners
+
+                document.querySelectorAll('.delete-item-btn').forEach(btn => {
+                    btn.addEventListener('click', function(e){
+                        // FIX: Prevent cart panel from closing when deleting an item.
+                        e.stopPropagation(); 
+
+                        
+
+                        const index = parseInt(btn.getAttribute('data-room-index'), 10);
+                        const c = getCart(); 
+                        if (c.length > index) { // Check if index is valid
+                            c.splice(index, 1); 
+                            saveCart(c); 
+                            renderCart(); 
+                            updateBadge();
+
+                        }
+                    });
+                });
+
+            }
+
+
+            // Update Total Payment
+            if(totalEl) totalEl.textContent = calculateTotal(cart);
+
+        }
+
+        // --- NEW FUNCTION: Setup Discount Button ---
+
+        function setupDiscount(){
+            const discountBtn = document.getElementById('use-discount-btn');
+            if(discountBtn) {
+                discountBtn.addEventListener('click', function(){
+                    // Toggle discount state
+                    isDiscountApplied = !isDiscountApplied;
+                    // Re-render to recalculate total and update button text
+                    renderCart(); 
+
+                });
+
+            }
+
+        }
+
+        function attachAddButtons(){
+            // ... (keep your existing attachAddButtons function, it works fine) ...
+            document.querySelectorAll('.add-room-btn').forEach(btn => {
+                btn.addEventListener('click', function(e){
+                    const card = btn.closest('.room-detail-card');
+                    if(!card) return;
+                    const titleEl = card.querySelector('.room-title');
+                    const priceEl = card.querySelector('.monthly-price');
+                    const title = titleEl ? titleEl.textContent.trim() : 'Room';
+                    const price = priceEl ? priceEl.textContent.trim().replace(' MONTHLY', '') : '';
+
+                    
+
+                    const cart = getCart();
+
+                    cart.push({ 
+
+                        id: Date.now(), 
+
+                        title: title, 
+
+                        price: price, 
+
+                        location: 'Martinez, Philippines', 
+
+                        image: ROOM_IMAGES[title] 
+
+                    });
+
+                    
+
+                    saveCart(cart);
+
+                    updateBadge();
+
+                    // optional visual feedback
+
+                    btn.textContent = 'Added ✓';
+
+                    setTimeout(()=> { btn.innerHTML = 'Add Room <span class="cart-icon">🛒</span>'; }, 800);
+
+                });
+
+            });
+
+        }
+
+
+        // Toggle cart panel (FIXED: Delete icon no longer closes the cart due to e.stopPropagation in renderCart)
+
+        function setupCartToggle(){
+            const headerCart = document.getElementById('header-cart');
+            const panel = document.getElementById('cart-panel');
+            const closeBtn = document.getElementById('cart-close');
+            if(!headerCart || !panel) return;
+            function openPanel(){
+                panel.classList.add('open');
+                panel.setAttribute('aria-hidden','false');
+                document.body.classList.add('cart-open');
+                renderCart(); // Render cart content when opening
+
+            }
+
+            function closePanel(){
+                panel.classList.remove('open');
+                panel.setAttribute('aria-hidden','true');
+                document.body.classList.remove('cart-open');
+
+            }
+
+
+            headerCart.addEventListener('click', (e)=>{
+                if(panel.classList.contains('open')) closePanel(); else openPanel();
+
+            });
+
+
+            if(closeBtn) closeBtn.addEventListener('click', (e)=>{ 
+                e.stopPropagation(); 
+                closePanel(); 
+
+            }); // Close button should still close the panel
+
+
+            // close when clicking outside (but ignore clicks on the header cart icon)
+
+            document.addEventListener('click', (e)=>{
+                if(!panel.classList.contains('open')) return;
+                const withinPanel = panel.contains(e.target);
+                const clickedCart = headerCart.contains(e.target);
+
+                
+
+                // Only close if click is not inside the panel AND not on the cart icon
+
+                if(!withinPanel && !clickedCart){ closePanel(); }
+
+            });
+
+
+            // also close on ESC key
+
+            document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape' && panel.classList.contains('open')) closePanel(); });
+        }
+
+
+     // --- NEW FUNCTION: Setup Checkout Button ---
+        function setupCheckoutButton(){
+            const checkoutBtn = document.getElementById('checkout-btn');
+            if(checkoutBtn){
+                checkoutBtn.addEventListener('click', function(e){
+                    e.preventDefault();
+                    // Store the total payment before redirecting (optional but good practice)
+                    const totalAmount = document.getElementById('cart-total')?.textContent;
+                    if(totalAmount) {
+                         // Simple way to pass total, better to calculate on the new page
+                        localStorage.setItem('checkout_total', totalAmount); 
+                    }
+                    window.location.href = 'checkout.html'; // Redirect to the new checkout page
+                });
+            }
+        }
+
+        // ... (after all the existing functions like setupCartToggle, setupDiscount, etc.) ...
+        
+        document.addEventListener('DOMContentLoaded', function(){
+            attachAddButtons();
+            setupCartToggle();
+            setupDiscount(); // Setup discount functionality
+            setupCheckoutButton(); // <--- CALL THE NEW FUNCTION HERE
+            updateBadge();
+
+        });
+
+       
+
+    })();
+
+document.addEventListener('DOMContentLoaded', function() {
+    const profileIcon = document.getElementById('profileIconToggle');
+    const container = document.querySelector('.profile-dropdown-container');
+
+    if (profileIcon && container) {
+        // Function para i-toggle ang 'active' class
+        profileIcon.addEventListener('click', function() {
+            container.classList.toggle('active');
+        });
+
+        // Tago-a ang menu kung mag-click sa gawas sa container
+        document.addEventListener('click', function(event) {
+            // Check kung ang gi-click nga element WALA sulod sa container
+            if (!container.contains(event.target)) {
+                container.classList.remove('active');
+            }
+        });
+    }
+});
+// --- Sidebar Menu Toggle Logic ---
+document.addEventListener('DOMContentLoaded', function() {
+    const hamburgerToggle = document.getElementById('hamburgerToggle');
+    const sidebar = document.getElementById('sidebar');
+    const sidebarBackBtn = document.getElementById('sidebarBackBtn'); // Karon naa na ni!
+
+    if (hamburgerToggle && sidebar) {
+        function openSidebar() {
+            sidebar.classList.add('active');
+            sidebar.setAttribute('aria-hidden', 'false'); // ADDED: Para sa accessibility
+            document.body.classList.add('sidebar-open');
+        }
+
+        function closeSidebar() {
+            sidebar.classList.remove('active');
+            sidebar.setAttribute('aria-hidden', 'true'); // ADDED: Para sa accessibility
+            document.body.classList.remove('sidebar-open');
+        }
+
+        // Toggle sa hamburger icon
+        hamburgerToggle.addEventListener('click', function(e) {
+            e.stopPropagation(); 
+            if (sidebar.classList.contains('active')) {
+                closeSidebar();
+            } else {
+                closeSidebar(); // Siguraduha nga walay lain nga pop-up ang open
+                openSidebar();
+            }
+        });
+
+        // Close sa back button
+        if (sidebarBackBtn) {
+            // USBA ang > ngadto sa X or < icon. Gamiton ang closeSidebar.
+            sidebarBackBtn.addEventListener('click', function(e) { 
+                e.stopPropagation();
+                closeSidebar();
+            });
+        }
+        
+        // Close kung mag-click sa gawas sa sidebar
+        document.addEventListener('click', function(event) {
+            const isClickOnHamburger = hamburgerToggle.contains(event.target);
+
+            if (sidebar.classList.contains('active') && !sidebar.contains(event.target) && !isClickOnHamburger) {
+                closeSidebar();
+            }
+        });
+        
+        // Close sa ESC key
+        document.addEventListener('keydown', (e) => { 
+            if(e.key === 'Escape' && sidebar.classList.contains('active')) {
+                closeSidebar();
+            }
+        });
+    }
+
+});
+
+// Kining logic kinahanglan i-place sa ubos sa imong existing code sa services.html
+
+</script>
+
+  <script src="script.js"></script>
+  <script src="ajax.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <title>Login / Signup</title>
+ 
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* tiny helper so toggling works without editing existing CSS */
+    .hidden { display: none; }
+    .form-switch { margin-top: 1rem; }
+    .form-switch button { margin-right: .5rem; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="picture/logo.png" alt="Logo">
+    </div>
+
+    <nav class="navbar">
+      <a href="#">HOME</a>
+      <a href="#">SERVICES</a>
+      <a href="#">ABOUT US</a>
+      <a href="#">CONTACT US</a>
+    </nav>
+
+    <div class="login">
+      <!-- Single header button: shows the opposite action of the current view -->
+      <button id="headerToggleBtn" class="login-btn" onclick="showSignup()">SIGN UP</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Login Section -->
+    <section id="loginSection" class="form-container">
+      <h2>Log in</h2>
+      <form id="loginForm" method="POST">
+        <label for="loginEmail">Email address</label>
+        <div class="input-group">
+          <input type="email" id="loginEmail" placeholder="marielou@yahoo.com" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required>
+        </div>
+
+        <label for="loginPassword">Password</label>
+        <div class="input-group">
+          <input type="password" id="loginPassword" placeholder="Enter your password" required>
+          <i class="fa fa-eye toggle-password" data-target="loginPassword"></i>
+        </div>
+
+        <a href="#" class="forgot">Forgot password?</a>
+
+        <button type="submit" class="primary-btn">Log in</button>
+        <div id="loginResponse" class="response" aria-live="polite"></div>
+
+        <p class="signup-text">Don’t have an account? <a href="#" onclick="showSignup(); return false;">Sign up</a></p>
+      </form>
+    </section>
+
+    <!-- Signup Section -->
+    <section id="signupSection" class="signup-container hidden">
+      <h2>Sign Up</h2>
+      <form id="signupForm" class="signup-grid" method="POST">
+
+        <!-- Column 1 -->
+        <div class="column">
+          <div class="input-group">
+            <label>First Name</label>
+            <input type="text" placeholder="First name" id="firstName"  name="firstname" required>
+          </div>
+
+          <div class="input-group">
+            <label>Last Name</label>
+            <input type="text" id="lastName" placeholder="Last name" name="lastname" required>
+          </div>
+
+          <div class="input-group">
+            <label>Phone number</label>
+            <input type="text" name="phone" id="phone" placeholder="09109878812" maxlength="11" oninput="this.value = this.value.replace(/[^0-9]/g, '');" required>
+          </div>
+
+          <div class="input-group">
+              <label for="birthday">Birthday</label>
+              <input type="date" id="birthday" name="birthdate" required>
+            </div>
+
+            <div class="input-group">
+              <label for="suffix">Suffix</label>
+              <select id="suffix" name="suffix">
+                <option value="">None</option>
+                <option value="Jr.">Jr.</option>
+                <option value="Sr.">Sr.</option>
+                <option value="II">II</option>
+                <option value="III">III</option>
+              </select>
+            </div>
+
+            <div class="input-group gender-group">
+                <label>Gender</label>
+                <div class="gender-options">
+                  <label><input type="radio" name="gender" value="male"> Male</label>
+                  <label><input type="radio" name="gender" value="female"> Female</label>
+                  <label><input type="radio" name="gender" value="other"> Other</label>
+                </div>
+              </div>
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="column">
+
+          <div class="input-group">
+            <label for="signupEmail">Email</label>
+            <input id="signupEmail" type="email" placeholder="marielou@yahoo.com"  name="email" required>
+          </div>
+
+          <div class="input-group">
+            <label>Create a password</label>
+            <input type="password" id="password" minlength="8"  name="password" required>
+            <i class="fa fa-eye toggle-password" data-target="password"></i>
+            <ul class="password-rules">
+              <li id="len">At least 8 characters long</li>
+              <li id="upper">Have at least 1 uppercase letter (A–Z)</li>
+              <li id="lower">Have at least 1 lowercase letter (a–z)</li>
+              <li id="num">Have at least 1 number (0–9)</li>
+              <li id="special">Have at least 1 special character (@ # $ % ^ & *)</li>
+              <li id="space">No spaces allowed</li>
+            </ul>
+          </div>
+
+          <div class="input-group">
+            <label>Confirm password</label>
+            <input type="password" id="confirmPassword" required>
+          </div>
+
+          <button type="submit" class="primary-btn" id="signupBtn">Sign up</button>
+          <div id="signupResponse" class="response" aria-live="polite"></div>
+
+          <p class="signup-text">Already have an account? <a href="#" onclick="showLogin(); return false;">Log in</a></p>
+        </div>
+
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>@<span>SOLS</span> Book Store</h3>
+      <p class="social">
+        Follow |  
+  <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+  <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+      </p>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <p>Home</p>
+      <p>Services</p>
+      <p>About Us</p>
+      <p>Contact Us</p>
+    </div>
+
+    <div>
+      <h4>Extra Links</h4>
+      <p>Help Center</p>
+      <p>Privacy Policy</p>
+      <p>Terms & Conditions</p>
+      <p>Customer Support</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script src="ajax.js"></script>
+</body>
+</html>

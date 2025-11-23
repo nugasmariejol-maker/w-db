@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Information</title>
+  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="checkout.css">
+  <link rel="stylesheet" href="services.css"> <link rel="stylesheet" href="checkout.css"> <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  
+</head>
+
+
+ <header>
+    
+
+  </header>
+
+<body class="checkout-body">
+    <main class="checkout-main">
+        <div class="checkout-container">
+            
+            <div class="checkout-header">
+                <a href="services.html" class="back-arrow">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left"><path d="m15 18-6-6 6-6"/></svg>
+                </a>
+                <h1 class="checkout-title">PROFILE INFORMATION</h1>
+            </div>
+
+            <form id="profileInfoForm">
+                
+                <div class="info-card">
+                    <div class="icon-section">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <div class="input-section">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" class="profile-input" required>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="icon-section">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 3.08 2h3a2 2 0 0 1 2 1.72 17.6 17.6 0 0 0 .61 1.76l.73 1.93a2 2 0 0 1-.27 2.24L4.35 12c1.4 1.4 2.86 2.86 4.35 4.35l2.64-2.64a2 2 0 0 1 2.24-.27l1.93.73A17.6 17.6 0 0 0 18.28 16a2 2 0 0 1 1.72 2z"/></svg>
+                    </div>
+                    <div class="input-section">
+                        <label for="contactNumber">Active Contact number</label>
+                        <input type="tel" id="contactNumber" name="contactNumber" class="profile-input" required>
+                    </div>
+                </div>
+                
+                <div class="info-card address-card">
+        
+                    <div class="input-section address-inputs">
+                        <label>FULL ADDRESS</label>
+                        <input type="text" id="municipality" name="municipality" placeholder="Municipality" class="profile-input profile-input-small" required>
+                        <input type="text" id="province" name="province" placeholder="Province" class="profile-input profile-input-small" required>
+                        <input type="text" id="streetAddress" name="streetAddress" placeholder="Street Address" class="profile-input profile-input-small" required>
+                        <input type="text" id="zipCode" name="zipCode" placeholder="Zip Code" class="profile-input profile-input-small" required>
+                    </div>
+                </div>
+
+
+            </form>
+
+            <div class="checkout-footer">
+                
+                </div>
+                <button type="submit" form="profileInfoForm" class="place-order-btn">SAVE PROFILE</button>
+            </div>
+
+        </div>
+    </main>
+    <footer class="footer">
+   
+  </footer>
+
+    <script>
+        // Profile persistence: prefer server-side when logged in, fallback to localStorage
+        const PROFILE_KEY = 'sb_profile';
+        let serverProfileAvailable = false;
+
+        function localLoadProfile() {
+            try {
+                const raw = localStorage.getItem(PROFILE_KEY);
+                return raw ? JSON.parse(raw) : null;
+            } catch (e) { return null; }
+        }
+
+        function localSaveProfile(profile) {
+            try {
+                localStorage.setItem(PROFILE_KEY, JSON.stringify(profile));
+                return true;
+            } catch (e) { return false; }
+        }
+
+        function populateForm(profile) {
+            if (!profile) return;
+            // profile may contain different shapes depending on source
+            document.getElementById('fullName').value = (profile.fullName || ((profile.firstname || '') + ' ' + (profile.lastname || ''))).trim();
+            document.getElementById('contactNumber').value = profile.contactNumber || profile.phone || '';
+            // address may be a string; try to parse
+            const addr = profile.address || '';
+            if (addr) {
+                // naive split by comma
+                const parts = addr.split(',').map(s => s.trim());
+                document.getElementById('streetAddress').value = parts[0] || '';
+                document.getElementById('municipality').value = parts[1] || '';
+                document.getElementById('province').value = parts[2] || '';
+                document.getElementById('zipCode').value = parts[3] || '';
+            } else {
+                document.getElementById('municipality').value = profile.municipality || '';
+                document.getElementById('province').value = profile.province || '';
+                document.getElementById('streetAddress').value = profile.streetAddress || '';
+                document.getElementById('zipCode').value = profile.zipCode || '';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('profileInfoForm');
+
+            // Try server first
+            fetch('api.php?action=get_profile', { credentials: 'same-origin' }).then(r => r.json()).then(data => {
+                if (data && !data.status) {
+                    serverProfileAvailable = true;
+                    populateForm(data);
+                } else {
+                    // fallback to local
+                    const p = localLoadProfile();
+                    populateForm(p);
+                }
+            }).catch(err => {
+                // network or not logged in -> fallback to local
+                const p = localLoadProfile();
+                populateForm(p);
+            });
+
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+
+                    const fullName = document.getElementById('fullName').value.trim();
+                    const contactNumber = document.getElementById('contactNumber').value.trim();
+                    const municipality = document.getElementById('municipality').value.trim();
+                    const province = document.getElementById('province').value.trim();
+                    const streetAddress = document.getElementById('streetAddress').value.trim();
+                    const zipCode = document.getElementById('zipCode').value.trim();
+                    const address = [streetAddress, municipality, province, zipCode].filter(Boolean).join(', ');
+
+                    if (serverProfileAvailable) {
+                        // split name into first/last
+                        const names = fullName.split(' ');
+                        const firstname = names.shift() || '';
+                        const lastname = names.join(' ') || '';
+
+                        const data = new FormData();
+                        data.append('firstname', firstname);
+                        data.append('lastname', lastname);
+                        data.append('phone', contactNumber);
+                        data.append('address', address);
+
+                        fetch('api.php?action=update_profile', { method: 'POST', body: data, credentials: 'same-origin' })
+                        .then(r => r.json())
+                        .then(resp => {
+                            if (resp && resp.status === 'success') {
+                                alert('Profile updated');
+                            } else {
+                                alert('Failed to update profile');
+                            }
+                        }).catch(err => {
+                            console.error('update_profile error', err);
+                            alert('Network error updating profile');
+                        });
+
+                    } else {
+                        const updated = {
+                            fullName, contactNumber, municipality, province, streetAddress, zipCode
+                        };
+                        const ok = localSaveProfile(updated);
+                        if (ok) alert('Profile information saved locally.');
+                        else alert('Could not save profile locally.');
+                    }
+                });
+            }
+
+            // Profile dropdown toggle (kept from original)
+            const profileIcon = document.getElementById('profileIconToggle');
+            const container = document.querySelector('.profile-dropdown-container');
+
+            if (profileIcon && container) {
+                profileIcon.addEventListener('click', function() {
+                    container.classList.toggle('active');
+                });
+
+                document.addEventListener('click', function(event) {
+                    if (!container.contains(event.target)) container.classList.remove('active');
+                });
+            }
+        });
+    </script>
+    
+</body>
+</html>

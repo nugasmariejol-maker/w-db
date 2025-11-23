@@ -1,0 +1,519 @@
+body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #1c1c3c;
+      background-color: #fff;
+      display: flex;
+      flex-direction: column;
+    }
+
+
+
+  header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: #fff;
+    }
+
+    .logo img {
+      width: 100px;
+      margin-left: 80px;
+    }
+
+    .navbar a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #1c1c3c;
+      font-weight: 600;
+    }
+
+    .navbar a:hover {
+      color: #a06c6a;
+    }
+
+    /* Active navigation link styling */
+    .navbar a.active {
+      color: #a06c6a;
+      border-bottom: 2px solid #a06c6a;
+      padding-bottom: 5px;
+    }
+
+    /* Styling para sa Profile Dropdown */
+.profile-dropdown-container {
+    position: relative; /* Kinahanglan kini para ang dropdown mo-pop-out og tarong */
+    display: inline-block;
+}
+
+.profile-icon {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    /* I-adjust ang size ug uban pa sa imong icon dinhi */
+}
+
+.profile-icon img {
+    width: 40px; /* E.g. 40px */
+    height: 40px;
+    border-radius: 50%; /* Kung gusto nimo lingin ang picture */
+    display: block;
+}
+
+/* Styling sa Dropdown Menu */
+.dropdown-menu {
+    position: absolute;
+    /* I-adjust ang position: pananglitan, ibutang sa tuo sa icon */
+    top: 100%; /* Sa ubos sa icon */
+    right: 0; /* Align sa tuo */
+    
+    background-color: white;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 10; /* Siguruha nga naa kini sa ibabaw sa uban pang content */
+    
+    min-width: 120px;
+    border-radius: 4px;
+    padding: 5px 0;
+    
+    /* ANG PINAKA-IMPORTANTE: Itago ang menu sa sinugdanan */
+    display: none; 
+}
+
+/* --- PROFILE DROPDOWN (FINAL EMJOI VERSION) --- */
+.profile-dropdown-container {
+    position: relative;
+    display: inline-block;
+}
+
+/* 1. Profile Icon (BUTTON) - Gi-flex aron ma-linya ang emoji ug ang arrow */
+.profile-icon {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    outline: none; 
+
+    display: flex; /* Aron maglinya ang emoji ug ang arrow */
+    align-items: center; 
+   
+}
+
+/* 2. Emoji Icon */
+.emoji-icon {
+    font-size: 30px; 
+    line-height: 1; 
+    display: block;
+}
+
+/* 3. Indicator Arrow */
+.dropdown-indicator {
+    font-size: 25px; 
+    color: #555; 
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+/* 4. I-rotate ang arrow kung aktibo ang menu */
+.profile-dropdown-container.active .dropdown-indicator {
+    transform: rotate(180deg);
+}
+
+
+/* 5. Styling sa Dropdown Menu */
+.dropdown-menu {
+    position: absolute;
+    top: 100%; 
+    right: 0; 
+    
+    background-color: white;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); 
+    z-index: 10; 
+    
+    min-width: 250px; 
+    border-radius: 4px;
+    padding: 5px 0;
+    
+    /* ITAGO ANG MENU SA SINUGDANAN */
+    display: none; 
+}
+
+/* 6. IPAKITA ANG MENU */
+.profile-dropdown-container.active .dropdown-menu {
+    display: block;
+}
+
+/* 7. Dropdown Items */
+.dropdown-item {
+    color: #555; 
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+     border-radius: 10px;
+}
+
+.dropdown-item:hover {
+    background-color: #f1f1f1;
+}
+.settings-btn {
+     color: #555; 
+   font-weight: 600;
+     letter-spacing: 1px;
+    font-weight: bold;
+    padding-top: 10px; 
+    padding-bottom: 10px; 
+    font-size: 13px;
+    /* Gipa-ibabaw gamay sa logout button */
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 5px;
+     font-family: 'Poppins', sans-serif;
+      flex-grow: 1;
+}
+
+/* Siguraduha nga lahi gihapon ang hover effect */
+.settings-btn:hover {
+     background-color: #f1f1f1;
+}
+
+/* 8. Logout Button */
+.logout-btn {
+    color: #555; 
+    font-weight: 600;
+    border-top: 1px solid #eee;
+    margin-top: 5px;
+    padding-top: 10px;
+    letter-spacing: 1px;
+    font-size: 12px;
+     font-family: 'Poppins', sans-serif;
+      flex-grow: 1;
+}
+.logout-btn:hover {
+    background-color: #f1f1f1;
+}
+
+/* Ang uban pang styling sa .emoji-icon, .dropdown-menu, ug .dropdown-item nagpabilin nga parehas. */
+
+
+    /* === MAIN SECTION === */
+    main {
+      /* reduce vertical padding so content sits closer to header */
+      padding: 18px 90px;
+      flex: 1;
+    }
+
+    .home-container {
+      border: 2px solid #a06c6a;
+      border-radius: 25px;
+      padding: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .text-section {
+      max-width: 550px;
+     
+    }
+
+      .text-section h1 {
+      font-size: 32px;
+      color: #1c1c3c;
+    }
+
+    .text-section span {
+      color: #b28380;
+      font-weight: 700;
+    }
+
+    .text-section p {
+      color: #1c1c3c;
+      margin: 15px 0 30px;
+      font-size: 16px;
+    }
+
+    .reserve-btn {
+      background: #4b5079;
+      color: #fff;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .reserve-btn:hover {
+      background: #383c63;
+    }
+
+    .illustration img {
+      width: 280px;
+      max-width: 100%;
+    }
+
+ 
+    .footer {
+    margin-top: 40px;
+    color: #555;
+    padding: 0px 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: space-around;
+  padding-left: 80px;
+  padding-right: 150px;
+  background: white;
+  border-radius: 50px 50px 0 0;
+
+  border: 2px solid #a06c6a;
+  text-align: center; 
+}
+
+.footer h3 {
+  font-size: 18px;   
+  font-weight: bold; 
+  margin-bottom: 15px; 
+}
+.footer h3 span { color:  #a06c6a }
+.footer h4 { margin-bottom: 8px; font-size: 14px; }
+.footer p { margin: 7px 0; font-size: 13px; }
+
+
+/* ========================= */
+/*      SERVICES TOPBAR      */
+/* ========================= */
+.services-topbar {
+  /* compact topbar so it aligns closer to header */
+  margin: 30px 30px;
+  padding: 12px 28px;
+  border: 2px solid #a06c6a;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+   
+}
+
+.title{
+  font-size:20px;
+  letter-spacing:2px;
+  text-align:center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.title .muted{font-weight:600;color: #b28380;margin-left:8px}
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-box input {
+  width: 200px;
+  padding: 10px 15px;
+  border-radius: 22px;
+  border: 1px solid #dcdcdc;
+}
+
+.cart-icon {
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+.hamburger {
+  font-size: 25px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+
+/* ========================= */
+/*  EXACT MATCH CARD DESIGN   */
+/* ========================= */
+/* CONTAINER: Aron ma-display ang 2 cards kada row */
+
+.services-grid-detail {
+
+    /* I-usab kini aron ang cards mo-arrange sa 2 columns */
+
+    display: flex;
+    flex-wrap: wrap; /* Importante aron molinya ang mga cards */
+    gap: 40px; /* Gap tali sa mga cards */
+    padding: 20px 80px; /* I-maintain ang padding sa main content */
+    justify-content: space-between; /* I-spread ang cards */
+
+}
+
+
+
+/* CARD CONTAINER: Karon, ang matag card mokuhag gamay sa 50% para magduha sila kada linya */
+
+.room-detail-card {
+
+    /* Kalkulahon ang width: (100% - gap) / 2 */
+
+    width: calc(50% - 20px); 
+    display: flex; /* Aron ang Text ug Image magtapad sulod sa card */
+    background: #fff;
+    border-radius: 20px; /* Gipa-ubos gamay ang radius */
+    padding: 20px; /* Gipa-ubos ang padding */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+
+    overflow: hidden;
+
+    box-sizing: border-box; /* Importante para sa kalkulasyon sa width */
+
+}
+
+
+
+/* LEFT COLUMN (Text) */
+
+.room-text-content {
+
+    flex: 1; /* Mag-adjust ang text area base sa content */
+
+    padding-right: 15px; /* Gipa-ubos ang padding */
+
+    max-width: 50%; /* Aron masiguro nga makita ang image */
+
+}
+
+
+
+/* RIGHT COLUMN (Image) */
+
+.room-image-detail {
+
+    flex: 1.5; /* Hatagan og mas dako nga space ang image */
+
+    border-radius: 15px; 
+
+    overflow: hidden;
+
+    position: relative;
+
+    min-height: 200px; /* Gipa-ubos ang minimum height */
+
+}
+
+
+
+.room-image-detail img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover; 
+
+    display: block;
+
+    border-radius: 10px; /* Gipa-ubos ang radius */
+
+}
+
+
+
+/* --- TEXT AND CONTENT ADJUSTMENTS --- */
+
+
+
+.room-title {
+    font-family: poppins, sans-serif;
+    font-size: 22px; /* Gipa-gamay ang title */
+    margin-bottom: 10px;
+
+}
+
+
+
+.monthly-price {
+
+    font-size: 16px; /* Gipa-gamay ang presyo */
+    font-family: poppins, sans-serif;
+    margin-bottom: 10px;
+
+}
+
+
+
+.price-icon {
+
+    font-size: 18px;
+    color: #b28380; /* Ang color sa icon nga murag sa picture */
+    margin-right: 5px;
+
+}
+
+
+
+.description-section {
+
+    margin-bottom: 15px;
+
+}
+
+
+
+.description-section p {
+
+    font-size: 13px; /* Gipa-gamay ang description text */
+    margin: 2px 0;
+    text-align: justify;
+
+}
+
+.highlight {
+
+    color: #b28380; /* Kolor sa gi-highlight nga text */
+
+    font-weight: 600;
+
+}
+
+
+
+/* ADD ROOM Button (Compact) */
+
+.add-room-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* I-center ang text/icon */
+    gap: 6px;
+    padding: 8px 15px; /* Gipa-gamay ang padding */
+    font-size: 14px; /* Gipa-gamay ang font */
+    font-weight: 600;
+    border-radius: 20px;
+
+    /* I-maintain ang colors */
+    background: #fff;
+    color: #a06c6a; 
+    cursor: pointer;
+    border: 2px solid #a06c6a; 
+
+    width: 60%; /* I-stretch ang button para sa text column */
+
+}
+
+
+
+.add-room-btn .cart-icon {
+
+    font-size: 18px;
+
+}
+
+.add-room-btn:hover {
+
+    background: #a06c6a;
+
+    color: #fff;
+
+}

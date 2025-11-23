@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders</title>
+    <link rel="stylesheet" href="services.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom properties for colors (based on your input) */
+        :root {
+            --main-color-dark: #1c1c3c; 
+            --text-color-primary: #a06c6a; /* Rose/Accent Color */
+            --accent-color: #a06c6a; 
+            --light-bg: #f7f7f7;
+            --border-color: rgba(160, 108, 106, 0.2); 
+            --card-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        body { 
+            font-family: 'Poppins', sans-serif; /* Applied font */
+            background-color: var(--light-bg); /* Use light background for body */
+        }
+        
+        /* Container style adjusted for mobile-style card based on your input */
+        .orders-container {
+            max-width: 420px; /* Reduced width to fit mobile style */
+            width: 95%;
+            margin: 120px auto 50px; 
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .order-card {
+            background-color: #fff;
+            border-radius: 20px; /* Adjusted radius for rounder card */
+            padding: 25px; /* Increased padding */
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        .order-header {
+            display: none; /* Hide top header since design only shows item details */
+        }
+        
+        /* Style for Orders, Amount, Status labels (Based on Design/Input) */
+        .item-list-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            font-weight: 700; /* Bolder font */
+            color: var(--text-color-primary); /* Accent color */
+            text-transform: uppercase;
+            font-size: 13px; /* Adjusted font size */
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+        }
+
+        /* Item Detail Row */
+        .order-item-detail {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .item-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-grow: 1;
+            flex-basis: 40%;
+        }
+        
+        .item-info img {
+            width: 65px; /* Smaller image size */
+            height: 65px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid #eee;
+        }
+
+        .item-name {
+            font-weight: 500;
+            color: #333;
+            font-size: 14px; /* Default text size */
+        }
+        
+        /* Amount Style */
+        .item-amount {
+             font-weight: 600;
+             color: #333;
+             flex-basis: 25%; 
+             text-align: center;
+             font-size: 14px;
+        }
+
+        /* Status Style (SHIPPED) */
+        .item-status {
+             background-color: #fef4f4;
+             color: var(--text-color-primary);
+             padding: 5px 10px; /* Reduced padding for smaller look */
+             border-radius: 15px;
+             font-weight: 600;
+             font-size: 12px; /* Small font size */
+             flex-basis: 25%;
+             text-align: center;
+             line-height: 1.5;
+        }
+
+        .arrow-icon { margin-left: 5px; font-size: 0.8em; }
+        
+        .no-orders-message {
+            text-align: center;
+            padding: 50px;
+            color: #888;
+        }
+        
+        /* Hide total payment if design is only for individual items */
+        .order-total {
+            display: none; 
+        }
+
+        /* Temporary H1 alignment */
+        .orders-page-title { 
+            color: var(--text-color-primary); 
+            text-align: center; 
+            margin-bottom: 40px;
+            font-size: 24px;
+        }
+        /* (Keep all existing :root variables and body styles here) */
+
+        /* --- NEW STYLES FOR BACK BUTTON & HEADER --- */
+        .orders-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between; /* Para ma-align ang button ug title */
+            margin-bottom: 20px;
+            padding: 10px 0;
+            position: relative;
+        }
+
+        .back-arrow {
+           color: var(--text-color-primary); /* Use the accent color */
+           text-decoration: none;
+           padding: 5px;
+           display: flex; /* Para ma-center ang SVG */
+           position: absolute; /* Ibutang sa left side */
+           left: 0;
+           z-index: 10;
+        }
+        
+        /* I-adjust ang Title para mo-center bisan naa ang button */
+        .orders-page-title { 
+            color: var(--text-color-primary); 
+            text-align: center; 
+            margin: 0 auto; /* Center the title horizontally */
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            width: 100%; /* Gamiton ang tibuok lapad */
+        }
+        
+        /* Siguraduhon nga ang container dili mag-padding sa gilid para magamit ang tibuok width */
+        .orders-container {
+            max-width: 420px; 
+            width: 95%;
+            margin: 120px auto 50px; 
+            padding: 0 15px; /* Add slight side padding only here */
+            box-sizing: border-box;
+        }
+        
+        /* (Keep all other existing styles like .order-card, .item-list-header, etc. here) */
+
+    </style>
+</head>
+<body>
+    
+    <header>
+      </header>
+
+   <main>
+    <div class="orders-container">
+        
+        <div class="orders-header">
+            <a href="services.html" class="back-arrow" aria-label="Go back">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left"><path d="m15 18-6-6 6-6"/></svg>
+            </a>
+            <h1 class="orders-page-title">My Orders</h1> 
+        </div>
+        <div id="orders-list">
+            </div>
+    </div>
+</main>
+    
+    <footer>
+       </footer>
+
+    <script>
+        // Room Images mapping
+        const ROOM_IMAGES = {
+            'Room 1': 'picture/download.jpeg',
+            'Room 2': 'picture/room2.jpeg',
+            'Room 3': 'picture/room3.png', 
+            'Room 4': 'picture/room4.jpeg',
+            'Room 5': 'picture/room2.jpeg',
+            'Room 6': 'picture/room3.png',
+            'Room 7': 'picture/room2.jpeg', 
+        };
+
+        function renderOrders() {
+            const listContainer = document.getElementById('orders-list');
+            listContainer.innerHTML = '';
+
+            // Try server first
+            fetch('api.php?action=get_orders', { credentials: 'same-origin' }).then(r => r.json()).then(orders => {
+                if (!orders || orders.length === 0) {
+                    // fallback to localStorage as a last resort
+                    const local = JSON.parse(localStorage.getItem('user_orders') || '[]');
+                    if (!local || local.length === 0) {
+                        listContainer.innerHTML = '<p class="no-orders-message">You have no recorded orders yet.</p>';
+                        return;
+                    }
+                    orders = local;
+                }
+
+                // Iterate orders (reverse for latest first)
+                orders.slice().reverse().forEach(order => {
+                    const orderCard = document.createElement('div');
+                    orderCard.className = 'order-card';
+                    
+                    orderCard.innerHTML = `
+                        <div class="item-list-header">
+                            <span style="flex-basis: 45%;">ORDERS <span class="arrow-icon">></span></span>
+                            <span style="flex-basis: 25%; text-align: center;">AMOUNT <span class="arrow-icon">></span></span>
+                            <span style="flex-basis: 25%; text-align: center;">STATUS <span class="arrow-icon">></span></span>
+                        </div>
+                        <div id="order-items-${order.id}"></div>
+                        <div class="order-total"></div>
+                    `;
+
+                    listContainer.appendChild(orderCard);
+                    const itemsContainer = document.getElementById(`order-items-${order.id}`);
+
+                    const items = order.items || [];
+                    items.forEach(item => {
+                        const itemDetail = document.createElement('div');
+                        itemDetail.className = 'order-item-detail';
+                        const imagePath = item.image || ROOM_IMAGES[item.title] || 'picture/default.png';
+                        
+                        let itemAmount = item.price || '';
+                        if (typeof itemAmount === 'string') {
+                            const priceMatch = itemAmount.match(/₱\s*([\d,]+)/);
+                            itemAmount = priceMatch ? '₱' + priceMatch[1] : itemAmount;
+                        }
+
+                        const status = order.status || 'PENDING';
+
+                        itemDetail.innerHTML = `
+                            <div class="item-info">
+                                <img src="${imagePath}" alt="${item.title}" onerror="this.src='picture/default.png'">
+                                <span class="item-name">${item.title}</span>
+                            </div>
+                            <span class="item-amount">${itemAmount}</span>
+                            <span class="item-status">${status}</span>
+                        `;
+                        itemsContainer.appendChild(itemDetail);
+                    });
+                });
+            }).catch(err => {
+                console.error('get_orders error', err);
+                // fallback to localStorage
+                const orders = JSON.parse(localStorage.getItem('user_orders') || '[]');
+                if (!orders || orders.length === 0) {
+                    listContainer.innerHTML = '<p class="no-orders-message">You have no recorded orders yet.</p>';
+                    return;
+                }
+                orders.slice().reverse().forEach(order => {
+                    const orderCard = document.createElement('div');
+                    orderCard.className = 'order-card';
+                    
+                    orderCard.innerHTML = `
+                        <div class="item-list-header">
+                            <span style="flex-basis: 45%;">ORDERS <span class="arrow-icon">></span></span>
+                            <span style="flex-basis: 25%; text-align: center;">AMOUNT <span class="arrow-icon">></span></span>
+                            <span style="flex-basis: 25%; text-align: center;">STATUS <span class="arrow-icon">></span></span>
+                        </div>
+                        <div id="order-items-${order.id}"></div>
+                        <div class="order-total"></div>
+                    `;
+
+                    listContainer.appendChild(orderCard);
+                    const itemsContainer = document.getElementById(`order-items-${order.id}`);
+                    (order.items || []).forEach(item => {
+                        const itemDetail = document.createElement('div');
+                        itemDetail.className = 'order-item-detail';
+                        const imagePath = item.image || ROOM_IMAGES[item.title] || 'picture/default.png';
+                        
+                        const priceMatch = (item.price || '').toString().match(/₱\s*([\d,]+)/);
+                        const itemAmount = priceMatch ? '₱' + priceMatch[1] : item.price;
+
+                        itemDetail.innerHTML = `
+                            <div class="item-info">
+                                <img src="${imagePath}" alt="${item.title}" onerror="this.src='picture/default.png'">
+                                <span class="item-name">${item.title}</span>
+                            </div>
+                            <span class="item-amount">${itemAmount}</span>
+                            <span class="item-status">${order.status || 'PENDING'}</span>
+                        `;
+                        itemsContainer.appendChild(itemDetail);
+                    });
+                });
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', renderOrders);
+    </script>
+    </body>
+</html>
